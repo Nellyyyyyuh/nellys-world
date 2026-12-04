@@ -1,0 +1,1324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | Nelly's World</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+</head>
+
+<body class="gallery-body" id="top">
+
+    <!-- SKIP NAVIGATION -->
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+    <!-- WEBSITE HEADER -->
+
+    <header>
+
+        <div class="home-live-date">
+            <span class="date-label">✦ TODAY IS</span>
+            <span id="live-day"></span>
+            <span id="live-date"></span>
+        </div>
+
+        <div class="status-bar">
+            <span>✦ EST. 2026</span>
+            <span>● ONLINE</span>
+        </div>
+
+        <h1>
+            <img src="Images/nelly-world-logo.png"
+                 alt="Nelly's World"
+                 class="website-logo">
+        </h1>
+
+        <div class="tagline">
+            <img src="Images/tagline.png"
+                 alt="a little world of my own"
+                 class="tagline-image">
+        </div>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="experience.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html" class="active"
+           aria-current="page">Gallery</a>
+        <a href="playlist.html">Playlist ♫</a>
+    </nav>
+
+
+    <!-- ACCESSIBILITY TOOLBAR -->
+
+    <section class="accessibility-toolbar">
+
+        <p class="accessibility-heading">
+            ✦ ACCESSIBILITY SETTINGS ✦
+        </p>
+
+        <div class="accessibility-options">
+
+            <button type="button"
+                    data-access="large"
+                    aria-pressed="false">
+                A+ Text
+            </button>
+
+            <button type="button"
+                    data-access="contrast"
+                    aria-pressed="false">
+                ◐ Contrast
+            </button>
+
+            <button type="button"
+                    data-access="text"
+                    aria-pressed="false">
+                ▤ Text Only
+            </button>
+
+            <button type="button"
+                    data-access="motion"
+                    aria-pressed="false">
+                Ⅱ Reduce Motion
+            </button>
+
+            <button type="button"
+                    data-access="reset">
+                ↻ Reset
+            </button>
+
+        </div>
+
+        <a href="https://www.w3.org/WAI/people-use-web/tools-techniques/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="accessibility-help">
+
+            Accessibility Help ↗
+
+        </a>
+
+    </section>
+
+
+    <!-- MAIN GALLERY CONTENT -->
+
+    <main class="gallery-main"
+          id="main-content"
+          tabindex="-1">
+
+
+        <!-- GALLERY COVER -->
+
+        <section class="gal-cover">
+
+            <div class="gal-cover-label">
+                <span>✦ PERSONAL MEMORY ARCHIVE</span>
+                <span>VOL. 06 / 2026</span>
+            </div>
+
+            <h2 class="gal-title">
+                <img src="Images/gallery-title.png"
+                     alt="Nelly's Memories.exe">
+            </h2>
+
+            <p class="gal-subtitle">
+                Life through my little lens ♡
+            </p>
+
+            <div class="gal-cover-description">
+
+                Welcome to my little digital memory archive!
+                Here is a collection of photographs featuring
+                my favourite foods, random little moments,
+                university life and memories with my friends.
+
+            </div>
+
+            <div class="gal-cover-bottom">
+                ✦ CAPTURED WITH LOVE ✦
+            </div>
+
+        </section>
+
+
+        <!-- MOVING MARQUEE -->
+
+        <div class="gal-marquee">
+
+            <div class="gal-marquee-track">
+
+                <span>
+
+                    ♡ LITTLE MOMENTS ✦ FOREVER MEMORIES
+                    ♡ LIFE THROUGH MY LENS ✦
+                    COLLECTING MEMORIES, NOT THINGS ✦
+
+                </span>
+
+                <span aria-hidden="true">
+
+                    ♡ LITTLE MOMENTS ✦ FOREVER MEMORIES
+                    ♡ LIFE THROUGH MY LENS ✦
+                    COLLECTING MEMORIES, NOT THINGS ✦
+
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- MEMORY FOLDER WINDOW -->
+
+        <section class="gal-desktop">
+
+            <div class="gal-window-bar">
+
+                <span>▣ My Memory Folders.exe</span>
+
+                <span aria-hidden="true">
+                    ─ □ ×
+                </span>
+
+            </div>
+
+            <div class="gal-window-content">
+
+                <h2>My Little Memory Archive ♡</h2>
+
+                <p class="gal-instruction">
+                    Click on a folder to unfold its memories!
+                </p>
+
+
+                <!-- FOUR FOLDERS -->
+
+                <div class="gal-folder-grid">
+
+
+                    <!-- FOODIE DIARY -->
+
+                    <button type="button"
+                            class="gal-folder"
+                            data-folder="food"
+                            aria-expanded="false"
+                            aria-controls="gal-photo-window">
+
+                        <img src="Images/gallery-folder.png"
+                             alt="">
+
+                        <strong>Foodie Diary</strong>
+
+                        <span>foodie_diary.exe</span>
+
+                        <small>+ Open Folder</small>
+
+                    </button>
+
+
+                    <!-- RANDOMS -->
+
+                    <button type="button"
+                            class="gal-folder"
+                            data-folder="random"
+                            aria-expanded="false"
+                            aria-controls="gal-photo-window">
+
+                        <img src="Images/gallery-folder.png"
+                             alt="">
+
+                        <strong>Randoms</strong>
+
+                        <span>randoms.exe</span>
+
+                        <small>+ Open Folder</small>
+
+                    </button>
+
+
+                    <!-- UNIVERSITY -->
+
+                    <button type="button"
+                            class="gal-folder"
+                            data-folder="uni"
+                            aria-expanded="false"
+                            aria-controls="gal-photo-window">
+
+                        <img src="Images/gallery-folder.png"
+                             alt="">
+
+                        <strong>University</strong>
+
+                        <span>university.exe</span>
+
+                        <small>+ Open Folder</small>
+
+                    </button>
+
+
+                    <!-- FRIENDS -->
+
+                    <button type="button"
+                            class="gal-folder"
+                            data-folder="friends"
+                            aria-expanded="false"
+                            aria-controls="gal-photo-window">
+
+                        <img src="Images/gallery-folder.png"
+                             alt="">
+
+                        <strong>Friends</strong>
+
+                        <span>friends.exe</span>
+
+                        <small>+ Open Folder</small>
+
+                    </button>
+
+                </div>
+
+
+                <!-- FOLDER STATUS -->
+
+                <div class="gal-folder-status">
+
+                    <span>▣ 4 Folders</span>
+
+                    <span id="gal-status"
+                          aria-live="polite">
+
+                        No folder selected
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPANDABLE PHOTOSTRIP WINDOW -->
+
+        <section class="gal-photo-window"
+                 id="gal-photo-window"
+                 hidden>
+
+            <div class="gal-window-bar">
+
+                <span id="gal-window-title">
+                    ▣ Memories.exe
+                </span>
+
+                <button type="button"
+                        id="gal-close-folder"
+                        aria-label="Close folder">
+
+                    ×
+
+                </button>
+
+            </div>
+
+            <div class="gal-photo-content">
+
+                <span class="gal-small-label">
+                    ✦ THE PHOTOBOOTH COLLECTION ✦
+                </span>
+
+                <h2 id="gal-collection-title">
+                    My Memories ♡
+                </h2>
+
+                <p id="gal-collection-description"></p>
+
+
+                <!-- DECORATIVE PHOTOSTRIP -->
+
+                <div class="gal-photostrip">
+
+
+                    <!-- FIRST PHOTOGRAPH -->
+
+                    <button type="button"
+                            class="gal-strip-slot gal-slot-one"
+                            aria-label="Enlarge first photograph">
+
+                        <img id="gal-photo-one"
+                             alt="First memory">
+
+                    </button>
+
+
+                    <!-- SECOND PHOTOGRAPH -->
+
+                    <button type="button"
+                            class="gal-strip-slot gal-slot-two"
+                            aria-label="Enlarge second photograph">
+
+                        <img id="gal-photo-two"
+                             alt="Second memory">
+
+                    </button>
+
+
+                    <!-- THIRD PHOTOGRAPH -->
+
+                    <button type="button"
+                            class="gal-strip-slot gal-slot-three"
+                            aria-label="Enlarge third photograph">
+
+                        <img id="gal-photo-three"
+                             alt="Third memory">
+
+                    </button>
+
+
+                    <!-- PNG FRAME -->
+
+                    <img src="Images/gallery-photostrip.png"
+                         alt=""
+                         class="gal-strip-frame">
+
+                </div>
+
+
+                <!-- PHOTOSTRIP CAPTION -->
+
+                <div class="gal-strip-caption">
+
+                    <span id="gal-strip-name">
+                        My Memories ♡
+                    </span>
+
+                    <small>
+                        NELLY'S WORLD • 2026
+                    </small>
+
+                </div>
+
+                <p class="gal-photo-hint">
+                    ✦ Click a photograph to enlarge it ✦
+                </p>
+
+                <button type="button"
+                        id="gal-fold-strip"
+                        class="gal-retro-button">
+
+                    ↑ Fold Photo Strip
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- VIDEO DIARIES -->
+
+        <section class="gal-video-window">
+
+            <div class="gal-window-bar">
+
+                <span>▣ Video Diaries.exe</span>
+
+                <span aria-hidden="true">─ □ ×</span>
+
+            </div>
+
+            <div class="gal-video-content">
+
+                <span class="gal-small-label">
+                    ✦ THE VIDEO COLLECTION ✦
+                </span>
+
+                <h2>Life in Motion ♡</h2>
+
+                <p class="gal-video-subtitle">
+
+                    Some memories deserve more
+                    than a photograph.
+
+                </p>
+
+                <div class="gal-video-player">
+
+                    <video id="gal-memory-video"
+                           controls
+                           playsinline
+                           preload="metadata"
+                           aria-label="My Memory Diary video">
+
+                        <source src="videos/memory-diary.mp4"
+                                type="video/mp4">
+
+                        <!--
+                        Add the caption track below after
+                        completing memory-diary.vtt.
+
+                        <track kind="captions"
+                               src="videos/memory-diary.vtt"
+                               srclang="en"
+                               label="English">
+                        -->
+
+                        Your browser does not support
+                        video playback.
+
+                    </video>
+
+                </div>
+
+
+                <!-- VIDEO STATUS -->
+
+                <div class="gal-video-status">
+
+                    <span>▣ memory-diary.mp4</span>
+
+                    <span id="gal-video-status-text"
+                          aria-live="polite">
+
+                        ● VIDEO DIARY
+
+                    </span>
+
+                </div>
+
+                <p class="gal-video-caption">
+
+                    Little moments, moving memories ♡
+
+                </p>
+
+
+                <!-- ACCESSIBLE VIDEO DESCRIPTION -->
+
+                <details class="gal-video-transcript">
+
+                    <summary>♡ About This Video</summary>
+
+                    <div class="gal-transcript-content">
+
+                        <h3>My Memory Diary</h3>
+
+                        <p>
+
+                            A little video diary from my
+                            personal memory archive.
+
+                        </p>
+
+                        <!--
+                        Add an accurate description of
+                        the video scenes, spoken words
+                        and meaningful sounds here.
+
+                        Change the summary to
+                        "Video Transcript" once completed.
+                        -->
+
+                    </div>
+
+                </details>
+
+            </div>
+
+        </section>
+
+
+        <!-- GALLERY CLOSING -->
+
+        <section class="gal-closing">
+
+            <span class="gal-small-label">
+                ✦ END OF MEMORY ARCHIVE ✦
+            </span>
+
+            <h2>More Memories to Come...</h2>
+
+            <p>
+
+                Life is made up of little moments,
+                and these are some of mine.
+                Here's to collecting more memories
+                along the way. ♡
+
+            </p>
+
+            <div class="gal-closing-hearts">
+                ♡ ✦ ♡
+            </div>
+
+        </section>
+
+
+        <!-- RETRO TASKBAR -->
+
+        <div class="gal-taskbar">
+
+            <a href="index.html"
+               class="gal-start">
+
+                ✦ Start
+
+            </a>
+
+            <span class="gal-taskbar-file">
+                ▣ Memories.exe
+            </span>
+
+            <span class="gal-online">
+                ● ONLINE
+            </span>
+
+        </div>
+
+
+        <!-- PAGE NAVIGATION -->
+
+        <div class="gal-page-navigation">
+
+            <a href="family.html"
+               class="gal-retro-button">
+
+                ← Family
+
+            </a>
+
+            <a href="playlist.html"
+               class="gal-retro-button">
+
+                Playlist →
+
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- ENLARGED PHOTO VIEWER -->
+
+    <dialog id="gal-lightbox"
+            class="gal-lightbox"
+            aria-label="Gallery photo viewer">
+
+        <div class="gal-window-bar">
+
+            <span>▣ Photo Viewer.exe</span>
+
+            <button type="button"
+                    id="gal-close-lightbox"
+                    aria-label="Close photo viewer">
+
+                ×
+
+            </button>
+
+        </div>
+
+        <div class="gal-lightbox-content">
+
+            <img id="gal-large-photo"
+                 alt="Enlarged gallery photograph">
+
+            <div class="gal-viewer-controls">
+
+                <button type="button"
+                        id="gal-previous"
+                        class="gal-retro-button">
+
+                    ← Prev
+
+                </button>
+
+                <span id="gal-photo-counter"
+                      aria-live="polite">
+
+                    1 / 3
+
+                </span>
+
+                <button type="button"
+                        id="gal-next"
+                        class="gal-retro-button">
+
+                    Next →
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </dialog>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Nelly's World. All rights reserved.
+            Designed and maintained by Nelly.
+
+        </p>
+
+        <p>IMD318 Individual Project</p>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+
+    <a href="#top"
+       class="floating-back-top"
+       aria-label="Back to top">
+
+        ↑ TOP ♡
+
+    </a>
+
+
+    <!-- LIVE DATE -->
+
+    <script src="live-date.js"></script>
+
+
+    <!-- GALLERY JAVASCRIPT -->
+
+    <script>
+
+        // =====================================
+        // GALLERY COLLECTIONS
+        // =====================================
+
+        const galleryCollections = {
+
+            food: {
+
+                title: "Foodie Diary",
+
+                filename: "foodie_diary.exe",
+
+                description:
+                    "A little collection of delicious moments and my favourite treats.",
+
+                photos: [
+                    "Images/food1.jpg",
+                    "Images/food2.jpg",
+                    "Images/food3.jpg"
+                ],
+
+                altTexts: [
+                    "Foodie Diary photograph one",
+                    "Foodie Diary photograph two",
+                    "Foodie Diary photograph three"
+                ]
+
+            },
+
+            random: {
+
+                title: "Randoms",
+
+                filename: "randoms.exe",
+
+                description:
+                    "Little things, unexpected moments and everything in between.",
+
+                photos: [
+                    "Images/random1.jpg",
+                    "Images/random2.jpg",
+                    "Images/random3.jpg"
+                ],
+
+                altTexts: [
+                    "Random memory photograph one",
+                    "Random memory photograph two",
+                    "Random memory photograph three"
+                ]
+
+            },
+
+            uni: {
+
+                title: "University",
+
+                filename: "university.exe",
+
+                description:
+                    "Memories from my university journey, one photograph at a time.",
+
+                photos: [
+                    "Images/uni1.jpg",
+                    "Images/uni2.jpg",
+                    "Images/uni3.jpg"
+                ],
+
+                altTexts: [
+                    "University memory photograph one",
+                    "University memory photograph two",
+                    "University memory photograph three"
+                ]
+
+            },
+
+            friends: {
+
+                title: "Friends",
+
+                filename: "friends.exe",
+
+                description:
+                    "Little adventures, laughter and precious moments with my friends.",
+
+                photos: [
+                    "Images/friends1.jpg",
+                    "Images/friends2.jpg",
+                    "Images/friends3.jpg"
+                ],
+
+                altTexts: [
+                    "Friends memory photograph one",
+                    "Friends memory photograph two",
+                    "Friends memory photograph three"
+                ]
+
+            }
+
+        };
+
+
+        // =====================================
+        // GALLERY VARIABLES
+        // =====================================
+
+        let activeFolder = null;
+
+        let currentPhoto = 0;
+
+        let activePhotos = [];
+
+        const folders =
+            document.querySelectorAll(".gal-folder");
+
+        const photoWindow =
+            document.getElementById("gal-photo-window");
+
+        const lightbox =
+            document.getElementById("gal-lightbox");
+
+        const stripPhotos = [
+
+            document.getElementById("gal-photo-one"),
+
+            document.getElementById("gal-photo-two"),
+
+            document.getElementById("gal-photo-three")
+
+        ];
+
+
+        // =====================================
+        // OPEN AND CLOSE FOLDERS
+        // =====================================
+
+        folders.forEach(function(folder) {
+
+            folder.addEventListener("click", function() {
+
+                const selectedFolder =
+                    folder.dataset.folder;
+
+                if (activeFolder === selectedFolder) {
+
+                    closeFolder();
+
+                } else {
+
+                    openFolder(selectedFolder);
+
+                }
+
+            });
+
+        });
+
+
+        // =====================================
+        // OPEN SELECTED FOLDER
+        // =====================================
+
+        function openFolder(folderName) {
+
+            activeFolder = folderName;
+
+            const collection =
+                galleryCollections[folderName];
+
+            activePhotos = collection.photos;
+
+            currentPhoto = 0;
+
+
+            // UPDATE FOLDER BUTTONS
+
+            folders.forEach(function(folder) {
+
+                const isActive =
+                    folder.dataset.folder === folderName;
+
+                folder.classList.toggle(
+                    "gal-folder-active",
+                    isActive
+                );
+
+                folder.setAttribute(
+                    "aria-expanded",
+                    String(isActive)
+                );
+
+                folder.querySelector("small").textContent =
+                    isActive
+                    ? "− Close Folder"
+                    : "+ Open Folder";
+
+            });
+
+
+            // UPDATE FOLDER CONTENT
+
+            document.getElementById(
+                "gal-window-title"
+            ).textContent =
+                "▣ " + collection.filename;
+
+            document.getElementById(
+                "gal-collection-title"
+            ).textContent =
+                collection.title + " ♡";
+
+            document.getElementById(
+                "gal-collection-description"
+            ).textContent =
+                collection.description;
+
+            document.getElementById(
+                "gal-strip-name"
+            ).textContent =
+                collection.title + " ♡";
+
+            document.getElementById(
+                "gal-status"
+            ).textContent =
+                collection.title +
+                " / " +
+                collection.photos.length +
+                " Photos";
+
+
+            // UPDATE PHOTOGRAPHS
+
+            stripPhotos.forEach(function(photo, index) {
+
+                photo.src =
+                    collection.photos[index];
+
+                photo.alt =
+                    collection.altTexts[index];
+
+                photo.parentElement.setAttribute(
+
+                    "aria-label",
+
+                    "Enlarge photograph: " +
+                    photo.alt
+
+                );
+
+            });
+
+
+            // SHOW PHOTOSTRIP
+
+            photoWindow.hidden = false;
+
+
+            // RESTART UNFOLD ANIMATION
+
+            photoWindow.classList.remove("gal-unfold");
+
+            void photoWindow.offsetWidth;
+
+            photoWindow.classList.add("gal-unfold");
+
+
+            // REDUCED MOTION SUPPORT
+
+            const reducedMotion =
+
+                window.matchMedia(
+                    "(prefers-reduced-motion: reduce)"
+                ).matches ||
+
+                document.documentElement.classList.contains(
+                    "access-motion"
+                ) ||
+
+                document.documentElement.classList.contains(
+                    "access-text"
+                );
+
+
+            photoWindow.scrollIntoView({
+
+                behavior:
+                    reducedMotion ? "instant" : "smooth",
+
+                block: "start"
+
+            });
+
+        }
+
+
+        // =====================================
+        // CLOSE FOLDER
+        // =====================================
+
+        function closeFolder() {
+
+            const previousFolder = activeFolder;
+
+            activeFolder = null;
+
+            photoWindow.hidden = true;
+
+            photoWindow.classList.remove("gal-unfold");
+
+            folders.forEach(function(folder) {
+
+                folder.classList.remove(
+                    "gal-folder-active"
+                );
+
+                folder.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+
+                folder.querySelector("small").textContent =
+                    "+ Open Folder";
+
+            });
+
+            document.getElementById(
+                "gal-status"
+            ).textContent =
+                "No folder selected";
+
+            const previousButton =
+                document.querySelector(
+
+                    '.gal-folder[data-folder="' +
+                    previousFolder +
+                    '"]'
+
+                );
+
+            if (previousButton) {
+
+                previousButton.focus();
+
+            }
+
+        }
+
+
+        document.getElementById("gal-close-folder")
+            .addEventListener("click", closeFolder);
+
+        document.getElementById("gal-fold-strip")
+            .addEventListener("click", closeFolder);
+
+
+        // =====================================
+        // OPEN ENLARGED PHOTOGRAPHS
+        // =====================================
+
+        document.querySelectorAll(".gal-strip-slot")
+            .forEach(function(slot, index) {
+
+                slot.addEventListener("click", function() {
+
+                    if (!activeFolder) return;
+
+                    currentPhoto = index;
+
+                    updateViewer();
+
+                    lightbox.showModal();
+
+                });
+
+            });
+
+
+        // =====================================
+        // UPDATE PHOTO VIEWER
+        // =====================================
+
+        function updateViewer() {
+
+            if (!activeFolder || !activePhotos.length) {
+                return;
+            }
+
+            const largePhoto =
+                document.getElementById("gal-large-photo");
+
+            largePhoto.src =
+                activePhotos[currentPhoto];
+
+            largePhoto.alt =
+                galleryCollections[activeFolder]
+                .altTexts[currentPhoto];
+
+            document.getElementById(
+                "gal-photo-counter"
+            ).textContent =
+
+                (currentPhoto + 1) +
+                " / " +
+                activePhotos.length;
+
+        }
+
+
+        // =====================================
+        // PREVIOUS PHOTOGRAPH
+        // =====================================
+
+        function previousPhoto() {
+
+            if (!activePhotos.length) return;
+
+            currentPhoto =
+
+                (currentPhoto - 1 + activePhotos.length)
+                % activePhotos.length;
+
+            updateViewer();
+
+        }
+
+
+        // =====================================
+        // NEXT PHOTOGRAPH
+        // =====================================
+
+        function nextPhoto() {
+
+            if (!activePhotos.length) return;
+
+            currentPhoto =
+
+                (currentPhoto + 1)
+                % activePhotos.length;
+
+            updateViewer();
+
+        }
+
+
+        document.getElementById("gal-previous")
+            .addEventListener("click", previousPhoto);
+
+        document.getElementById("gal-next")
+            .addEventListener("click", nextPhoto);
+
+
+        // =====================================
+        // CLOSE PHOTO VIEWER
+        // =====================================
+
+        document.getElementById("gal-close-lightbox")
+            .addEventListener("click", function() {
+
+                lightbox.close();
+
+            });
+
+        lightbox.addEventListener("click", function(event) {
+
+            if (event.target === lightbox) {
+
+                lightbox.close();
+
+            }
+
+        });
+
+
+        // =====================================
+        // KEYBOARD PHOTO NAVIGATION
+        // =====================================
+
+        lightbox.addEventListener("keydown", function(event) {
+
+            if (event.key === "ArrowLeft") {
+
+                event.preventDefault();
+
+                previousPhoto();
+
+            }
+
+            if (event.key === "ArrowRight") {
+
+                event.preventDefault();
+
+                nextPhoto();
+
+            }
+
+        });
+
+
+        // =====================================
+        // VIDEO PLAYBACK STATUS
+        // =====================================
+
+        const galleryVideo =
+            document.getElementById("gal-memory-video");
+
+        const galleryVideoStatus =
+            document.getElementById("gal-video-status-text");
+
+        galleryVideo.addEventListener("loadedmetadata",
+            function() {
+
+                galleryVideoStatus.textContent =
+                    "● READY TO PLAY";
+
+            }
+        );
+
+        galleryVideo.addEventListener("playing",
+            function() {
+
+                galleryVideoStatus.textContent =
+                    "▶ NOW PLAYING";
+
+            }
+        );
+
+        galleryVideo.addEventListener("pause",
+            function() {
+
+                if (!galleryVideo.ended) {
+
+                    galleryVideoStatus.textContent =
+                        "Ⅱ PAUSED";
+
+                }
+
+            }
+        );
+
+        galleryVideo.addEventListener("ended",
+            function() {
+
+                galleryVideoStatus.textContent =
+                    "♡ PLAYBACK COMPLETE";
+
+            }
+        );
+
+        function showGalleryVideoError() {
+
+            galleryVideoStatus.textContent =
+                "VIDEO UNAVAILABLE";
+
+        }
+
+        galleryVideo.addEventListener(
+            "error",
+            showGalleryVideoError
+        );
+
+        galleryVideo.querySelector("source")
+            .addEventListener(
+                "error",
+                showGalleryVideoError
+            );
+
+
+        // =====================================
+        // TEXT ONLY VIDEO SUPPORT
+        // =====================================
+
+        const galleryAccessObserver =
+            new MutationObserver(function() {
+
+                if (
+                    document.documentElement.classList
+                    .contains("access-text")
+                ) {
+
+                    galleryVideo.pause();
+
+                    document.querySelector(
+                        ".gal-video-transcript"
+                    ).open = true;
+
+                }
+
+            });
+
+        galleryAccessObserver.observe(
+
+            document.documentElement,
+
+            {
+                attributes: true,
+                attributeFilter: ["class"]
+            }
+
+        );
+
+    </script>
+
+
+    <!-- ACCESSIBILITY SCRIPT -->
+
+    <script src="accessibility.js"></script>
+
+    <!-- WEBSITE CREATION AND UPDATE DATES -->
+
+<script src="website-dates.js"></script>
+
+</body>
+
+</html>

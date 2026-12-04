@@ -1,0 +1,1500 @@
+
+/* =========================================
+   GALLERY - NELLY'S MEMORIES.EXE
+   ========================================= */
+
+.gallery-main,
+.gal-lightbox {
+
+    --gal-cherry: #7F1A1B;
+    --gal-denim: #376484;
+    --gal-navy: #0A2845;
+    --gal-silver: #BFC8CD;
+    --gal-sky: #B1CFE4;
+    --gal-cream: #E2D8CB;
+    --gal-paper: #F8F3EA;
+}
+
+.gallery-main {
+
+    display: block;
+    visibility: visible;
+    opacity: 1;
+
+    width: 92%;
+    max-width: 1000px;
+
+    margin: 35px auto;
+
+    color: var(--gal-navy);
+
+    font-family: Georgia, serif;
+}
+
+.gallery-main *,
+.gal-lightbox * {
+    box-sizing: border-box;
+}
+
+.gallery-main [hidden] {
+    display: none !important;
+}
+
+/* =========================================
+   GALLERY COVER
+   ========================================= */
+
+.gal-cover {
+
+    width: 85%;
+    max-width: 750px;
+
+    margin: 0 auto;
+    padding: 20px;
+
+    background-color: var(--gal-cream);
+
+    background-image:
+        radial-gradient(
+            #37648425 1px,
+            transparent 1px
+        );
+
+    background-size: 8px 8px;
+
+    border: 4px double var(--gal-cherry);
+
+    box-shadow:
+        5px 5px 0 var(--gal-silver),
+        10px 10px 0 var(--gal-denim);
+
+    text-align: center;
+}
+
+.gal-cover-label {
+
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding-bottom: 10px;
+
+    border-bottom: 1px dashed var(--gal-cherry);
+
+    color: var(--gal-cherry);
+
+    font-family: "Courier New", monospace;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.gal-title {
+
+    margin: 20px auto 10px;
+    padding: 0;
+}
+
+.gal-title img {
+
+    display: block;
+
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+
+    margin: auto;
+
+    filter: drop-shadow(0 5px 4px #00000030);
+}
+
+.gal-subtitle {
+
+    color: var(--gal-cherry);
+
+    font-size: 20px;
+    font-style: italic;
+
+    margin: 15px 0;
+}
+
+.gal-cover-description {
+
+    max-width: 550px;
+
+    margin: 15px auto;
+
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.gal-cover-bottom {
+
+    padding-top: 15px;
+
+    border-top: 1px dashed var(--gal-cherry);
+
+    color: var(--gal-denim);
+
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+/* =========================================
+   MOVING MARQUEE
+   ========================================= */
+
+.gal-marquee {
+
+    margin: 35px auto;
+
+    padding: 12px 0;
+
+    background: var(--gal-cherry);
+    color: var(--gal-cream);
+
+    border: 3px ridge var(--gal-silver);
+
+    overflow: hidden;
+
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.gal-marquee-track {
+
+    display: flex;
+
+    width: max-content;
+
+    animation: gal-scroll 25s linear infinite;
+}
+
+.gal-marquee-track span {
+
+    white-space: nowrap;
+
+    padding-right: 40px;
+}
+
+.gal-marquee:hover .gal-marquee-track {
+
+    animation-play-state: paused;
+}
+
+@keyframes gal-scroll {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* =========================================
+   RETRO DESKTOP WINDOW
+   ========================================= */
+
+.gal-desktop,
+.gal-photo-window {
+
+    width: 90%;
+    max-width: 800px;
+
+    margin: 30px auto;
+
+    background: var(--gal-silver);
+
+    border: 4px ridge var(--gal-silver);
+
+    box-shadow: 6px 6px 0 var(--gal-navy);
+}
+
+.gal-window-bar {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 10px 12px;
+
+    background: linear-gradient(
+        to right,
+        #7F1A1B,
+        #A13A40
+    );
+
+    color: #FFFFFF;
+
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.gal-window-bar button {
+
+    width: 25px;
+    height: 25px;
+
+    padding: 0;
+
+    background: #BFC8CD;
+    color: #0A2845;
+
+    border: 3px outset #FFFFFF;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.gal-window-bar button:active {
+
+    border-style: inset;
+}
+
+.gal-window-content {
+
+    padding: 30px 20px 15px;
+
+    background-color: var(--gal-cream);
+
+    background-image:
+        linear-gradient(
+            #37648412 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            #37648412 1px,
+            transparent 1px
+        );
+
+    background-size: 20px 20px;
+
+    text-align: center;
+}
+
+.gal-window-content h2,
+.gal-photo-content h2,
+.gal-closing h2 {
+
+    margin: 10px 0 15px;
+
+    color: var(--gal-cherry);
+
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 4vw, 34px);
+    font-style: italic;
+}
+
+.gal-instruction {
+
+    margin: 10px 0 25px;
+
+    color: var(--gal-denim);
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+}
+
+/* =========================================
+   CLICKABLE FOLDER ICONS
+   ========================================= */
+
+.gal-folder-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+
+    max-width: 600px;
+
+    margin: auto;
+}
+
+.gal-folder {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-width: 0;
+
+    padding: 15px 10px;
+
+    background: transparent;
+
+    border: 2px solid transparent;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.gal-folder img {
+
+    display: block;
+
+    width: 85%;
+    max-width: 190px;
+    height: auto;
+
+    margin: 0 auto 10px;
+
+    filter: drop-shadow(3px 5px 4px #00000030);
+
+    transition: transform 0.3s ease;
+}
+
+.gal-folder:hover img {
+
+    transform: translateY(-8px) rotate(-3deg);
+}
+
+.gal-folder:hover {
+
+    background: #B1CFE450;
+
+    border: 2px dashed var(--gal-denim);
+}
+
+.gal-folder-active {
+
+    background: var(--gal-sky);
+
+    border: 2px dashed var(--gal-cherry);
+
+    box-shadow: 3px 3px 0 var(--gal-silver);
+}
+
+.gal-folder-active img {
+
+    transform: scale(1.05);
+}
+
+.gal-folder strong {
+
+    color: var(--gal-cherry);
+
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-style: italic;
+
+    margin: 5px 0;
+}
+
+.gal-folder span {
+
+    color: var(--gal-denim);
+
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+
+    overflow-wrap: anywhere;
+}
+
+.gal-folder small {
+
+    margin-top: 10px;
+
+    padding: 5px 10px;
+
+    background: var(--gal-cherry);
+    color: #FFFFFF;
+
+    border: 2px ridge var(--gal-silver);
+
+    font-family: "Courier New", monospace;
+    font-size: 10px;
+}
+
+/* FOLDER STATUS BAR */
+
+.gal-folder-status {
+
+    display: flex;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    margin-top: 25px;
+    padding: 8px 10px;
+
+    background: var(--gal-silver);
+
+    border: 2px inset #FFFFFF;
+
+    color: var(--gal-navy);
+
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+}
+
+/* =========================================
+   FOLDABLE PHOTO WINDOW
+   ========================================= */
+
+.gal-photo-window {
+
+    max-width: 650px;
+
+    scroll-margin-top: 20px;
+
+    transform-origin: top center;
+}
+
+.gal-unfold {
+
+    animation: gal-unfold-animation 0.65s ease both;
+}
+
+@keyframes gal-unfold-animation {
+
+    0% {
+        opacity: 0;
+        transform: perspective(1000px) rotateX(-65deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: perspective(1000px) rotateX(0deg);
+    }
+}
+
+.gal-photo-content {
+
+    padding: 30px 20px;
+
+    background-color: var(--gal-cream);
+
+    background-image:
+        radial-gradient(
+            #7F1A1B15 1px,
+            transparent 1px
+        );
+
+    background-size: 10px 10px;
+
+    text-align: center;
+}
+
+.gal-small-label {
+
+    color: var(--gal-denim);
+
+    font-family: "Courier New", monospace;
+    font-size: 10px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+#gal-collection-description {
+
+    max-width: 450px;
+
+    margin: 15px auto 25px;
+
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+/* =========================================
+   DECORATIVE PHOTO STRIP
+   ========================================= */
+
+.gal-photostrip {
+
+    position: relative;
+
+    isolation: isolate;
+
+    width: 80%;
+    max-width: 320px;
+
+    margin: 20px auto;
+
+    transform-origin: top center;
+
+    filter: drop-shadow(5px 8px 6px #00000035);
+
+    transition: transform 0.4s ease;
+}
+
+.gal-photostrip:hover {
+
+    transform: rotate(-1deg) scale(1.02);
+}
+
+/* PNG FRAME - TOP LAYER */
+
+.gal-strip-frame {
+
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    z-index: 2;
+
+    pointer-events: none;
+}
+
+/* PHOTOGRAPH SLOTS */
+
+.gal-strip-slot {
+
+    position: absolute;
+
+    left: 23.5%;
+
+    width: 52%;
+    height: 20%;
+
+    margin: 0;
+    padding: 0;
+
+    background: var(--gal-sky);
+
+    border: none;
+    border-radius: 7px;
+
+    overflow: hidden;
+
+    z-index: 1;
+
+    cursor: zoom-in;
+}
+
+/* FIRST PHOTOGRAPH */
+
+.gal-slot-one {
+
+    top: 15%;
+}
+
+/* SECOND PHOTOGRAPH */
+
+.gal-slot-two {
+
+    top: 40%;
+}
+
+/* THIRD PHOTOGRAPH */
+
+.gal-slot-three {
+
+    top: 65%;
+}
+
+.gal-strip-slot img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    max-width: none;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.4s ease;
+}
+
+.gal-strip-slot:hover img {
+
+    transform: scale(1.08);
+}
+
+/* PHOTO STRIP CAPTION */
+
+.gal-strip-caption {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin: 20px auto;
+}
+
+.gal-strip-caption span {
+
+    color: var(--gal-cherry);
+
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-style: italic;
+}
+
+.gal-strip-caption small {
+
+    color: var(--gal-denim);
+
+    font-family: "Courier New", monospace;
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+.gal-photo-hint {
+
+    color: var(--gal-denim);
+
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+
+    margin: 20px auto;
+}
+
+/* =========================================
+   RETRO BUTTONS
+   ========================================= */
+
+.gal-retro-button {
+
+    display: inline-block;
+
+    padding: 10px 15px;
+
+    background: #7F1A1B;
+    color: #FFFFFF;
+
+    border: 3px ridge #BFC8CD;
+
+    box-shadow: 3px 3px 0 #376484;
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.gal-retro-button:hover {
+
+    background: #376484;
+    color: #E2D8CB;
+
+    transform: translateY(-3px);
+}
+
+.gal-retro-button:active {
+
+    border-style: inset;
+
+    transform: translateY(0);
+}
+
+/* =========================================
+   PHOTO LIGHTBOX
+   ========================================= */
+
+.gal-lightbox {
+
+    position: fixed;
+
+    width: 700px;
+
+    max-width: 90vw;
+    max-height: 90vh;
+
+    padding: 0;
+
+    background: var(--gal-silver);
+
+    border: 4px ridge var(--gal-silver);
+
+    box-shadow: 7px 7px 0 var(--gal-navy);
+
+    overflow: auto;
+}
+
+.gal-lightbox::backdrop {
+
+    background: #0A2845E0;
+
+    backdrop-filter: blur(5px);
+}
+
+.gal-lightbox-content {
+
+    padding: 15px;
+
+    background: var(--gal-cream);
+}
+
+#gal-large-photo {
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    max-height: 65vh;
+
+    margin: auto;
+
+    object-fit: contain;
+}
+
+.gal-viewer-controls {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+#gal-photo-counter {
+
+    color: var(--gal-navy);
+
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* =========================================
+   GALLERY CLOSING
+   ========================================= */
+
+.gal-closing {
+
+    width: 90%;
+    max-width: 750px;
+
+    margin: 40px auto;
+    padding: 30px 25px;
+
+    background: var(--gal-cream);
+
+    border: 4px double var(--gal-cherry);
+
+    box-shadow: 5px 5px 0 var(--gal-denim);
+
+    text-align: center;
+}
+
+.gal-closing p {
+
+    max-width: 500px;
+
+    margin: 15px auto;
+
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.gal-closing-hearts {
+
+    margin-top: 20px;
+
+    color: var(--gal-cherry);
+
+    font-size: 25px;
+
+    letter-spacing: 8px;
+
+    animation: gal-heart-float 3s ease-in-out infinite;
+}
+
+@keyframes gal-heart-float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+/* =========================================
+   RETRO TASKBAR
+   ========================================= */
+
+.gal-taskbar {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 8px;
+
+    background: var(--gal-silver);
+
+    border: 3px outset #FFFFFF;
+
+    color: var(--gal-navy);
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+}
+
+.gal-start {
+
+    padding: 7px 12px;
+
+    background: var(--gal-silver);
+    color: var(--gal-navy);
+
+    border: 3px outset #FFFFFF;
+
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+.gal-start:active {
+
+    border-style: inset;
+}
+
+.gal-taskbar-file {
+
+    padding: 7px 12px;
+
+    border: 2px inset #FFFFFF;
+
+    font-weight: bold;
+}
+
+.gal-online {
+
+    color: var(--gal-cherry);
+
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* PAGE NAVIGATION */
+
+.gal-page-navigation {
+
+    display: flex;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin: 30px auto;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.gallery-main button:focus-visible,
+.gallery-main a:focus-visible,
+.gal-lightbox button:focus-visible {
+
+    outline: 3px solid #376484;
+
+    outline-offset: 4px;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    .gallery-main {
+
+        width: 94%;
+
+        margin: 25px auto;
+    }
+
+    .gal-cover,
+    .gal-desktop,
+    .gal-photo-window,
+    .gal-closing {
+
+        width: 95%;
+    }
+
+    .gal-cover {
+
+        padding: 12px;
+    }
+
+    .gal-cover-label {
+
+        font-size: 8px;
+    }
+
+    .gal-subtitle {
+
+        font-size: 16px;
+    }
+
+    .gal-window-content {
+
+        padding: 20px 10px 10px;
+    }
+
+    .gal-folder-grid {
+
+        gap: 10px;
+    }
+
+    .gal-folder {
+
+        padding: 10px 5px;
+    }
+
+    .gal-folder img {
+
+        width: 95%;
+        max-width: 145px;
+    }
+
+    .gal-folder strong {
+
+        font-size: 17px;
+    }
+
+    .gal-folder span {
+
+        font-size: 9px;
+    }
+
+    .gal-folder small {
+
+        font-size: 9px;
+    }
+
+    .gal-photo-content {
+
+        padding: 20px 10px;
+    }
+
+    .gal-photostrip {
+
+        width: 90%;
+        max-width: 270px;
+    }
+
+    .gal-folder-status {
+
+        font-size: 9px;
+    }
+
+    .gal-taskbar {
+
+        font-size: 10px;
+    }
+
+    .gal-taskbar-file {
+
+        padding: 5px;
+    }
+
+    .gal-online {
+
+        font-size: 9px;
+    }
+
+    .gal-retro-button {
+
+        font-size: 10px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gallery-main *,
+    .gal-lightbox * {
+
+        animation: none !important;
+        transition: none !important;
+    }
+}
+/* =========================================
+   VIDEO DIARIES - RETRO MEDIA PLAYER
+   ========================================= */
+
+.gal-video-window {
+    width: 90%;
+    max-width: 750px;
+    margin: 35px auto;
+
+    background: #BFC8CD;
+    border: 4px ridge #BFC8CD;
+
+    box-shadow: 6px 6px 0 #0A2845;
+}
+
+.gal-video-content {
+    padding: 30px 20px;
+
+    background-color: #E2D8CB;
+
+    background-image:
+        radial-gradient(
+            #37648420 1px,
+            transparent 1px
+        );
+
+    background-size: 8px 8px;
+
+    text-align: center;
+}
+
+.gal-video-content h2 {
+    color: #7F1A1B;
+
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-style: italic;
+
+    margin: 15px 0;
+}
+
+.gal-video-subtitle {
+    color: #376484;
+
+    font-size: 15px;
+    font-style: italic;
+
+    margin-bottom: 25px;
+}
+
+/* VIDEO PLAYER FRAME */
+
+.gal-video-player {
+    width: 100%;
+    max-width: 600px;
+
+    margin: 20px auto;
+    padding: 10px;
+
+    background: #0A2845;
+
+    border: 5px ridge #BFC8CD;
+
+    box-shadow: 4px 4px 0 #376484;
+}
+
+.gal-video-player video {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+
+    background: #000000;
+}
+
+/* VIDEO STATUS BAR */
+
+.gal-video-status {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+    max-width: 600px;
+
+    margin: 15px auto;
+    padding: 10px;
+
+    background: #BFC8CD;
+    border: 2px inset #FFFFFF;
+
+    color: #0A2845;
+
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* VIDEO CAPTION */
+
+.gal-video-caption {
+    color: #7F1A1B;
+
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+
+    margin: 20px auto 5px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .gal-video-window {
+        width: 95%;
+    }
+
+    .gal-video-content {
+        padding: 20px 12px;
+    }
+
+    .gal-video-content h2 {
+        font-size: 25px;
+    }
+
+    .gal-video-player {
+        padding: 5px;
+    }
+
+    .gal-video-status {
+        font-size: 9px;
+    }
+
+    .gal-video-caption {
+        font-size: 15px;
+    }
+}
+
+/* =====================================
+   GALLERY - VIDEO TRANSCRIPT
+===================================== */
+
+.gal-video-transcript {
+    width: 100%;
+    max-width: 600px;
+    margin: 25px auto;
+    background: #E2D8CB;
+    border: 2px dashed #376484;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.gal-video-transcript summary {
+    padding: 15px;
+    color: #7F1A1B;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.gal-video-transcript summary:hover {
+    background: #B1CFE4;
+}
+
+.gal-transcript-content {
+    padding: 20px;
+    background: #F8F3EA;
+    border-top: 1px dashed #376484;
+}
+
+.gal-transcript-content h3 {
+    color: #7F1A1B;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-style: italic;
+    margin: 0 0 15px;
+}
+
+.gal-transcript-content p {
+    color: #0A2845;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   GALLERY - TEXT ONLY MODE
+===================================== */
+
+html.access-text .gal-photostrip {
+    display: grid !important;
+    gap: 12px;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: auto !important;
+    transform: none !important;
+}
+
+html.access-text .gal-strip-slot {
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 45px;
+    transform: none !important;
+    background: #E2D8CB;
+    border: 1px solid #376484;
+}
+
+html.access-text .gal-folder {
+    height: auto !important;
+    min-height: 100px;
+}
+
+html.access-text .gal-video-player {
+    display: none !important;
+}
+
+html.access-text .gal-lightbox-content {
+    height: auto !important;
+}
+
+html.access-text .gal-video-status,
+html.access-text .gal-photo-hint {
+    display: none !important;
+}
+
+
+/* REDUCED MOTION */
+
+html.access-motion .gal-marquee-track,
+html.access-text .gal-marquee-track {
+    transform: none !important;
+    white-space: normal !important;
+    width: auto !important;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .gal-video-transcript summary {
+        font-size: 12px;
+    }
+
+    .gal-transcript-content {
+        padding: 15px;
+    }
+
+}
+
+/* =====================================
+   GALLERY - VIDEO TRANSCRIPT
+===================================== */
+
+.gal-video-transcript {
+    width: 100%;
+    max-width: 600px;
+    margin: 25px auto;
+    background: #E2D8CB;
+    border: 2px dashed #376484;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.gal-video-transcript summary {
+    padding: 15px;
+    color: #7F1A1B;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.gal-video-transcript summary:hover {
+    background: #B1CFE4;
+}
+
+.gal-transcript-content {
+    padding: 20px;
+    background: #F8F3EA;
+    border-top: 1px dashed #376484;
+}
+
+.gal-transcript-content h3 {
+    color: #7F1A1B;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-style: italic;
+    margin: 0 0 15px;
+}
+
+.gal-transcript-content p {
+    color: #0A2845;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* =====================================
+   GALLERY - KEYBOARD ACCESSIBILITY
+===================================== */
+
+.gal-folder:focus-visible,
+.gal-strip-slot:focus-visible,
+.gal-retro-button:focus-visible,
+.gal-video-transcript summary:focus-visible {
+    outline: 3px solid #7F1A1B;
+    outline-offset: 4px;
+}
+
+.gal-photo-window[hidden] {
+    display: none !important;
+}
+
+
+/* =====================================
+   GALLERY - TEXT ONLY MODE
+===================================== */
+
+html.access-text .gal-photostrip {
+    display: grid !important;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: auto !important;
+    transform: none !important;
+}
+
+html.access-text .gal-strip-slot {
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 45px;
+    transform: none !important;
+    background: #E2D8CB;
+    border: 1px solid #376484;
+    overflow: visible !important;
+}
+
+html.access-text .gal-folder {
+    height: auto !important;
+    min-height: 100px;
+}
+
+html.access-text .gal-video-player {
+    display: none !important;
+}
+
+html.access-text .gal-lightbox-content {
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+html.access-text .gal-video-status,
+html.access-text .gal-photo-hint {
+    display: none !important;
+}
+
+html.access-text .gal-cover {
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+html.access-text .gal-title {
+    height: auto !important;
+}
+
+html.access-text .gal-title .access-image-description {
+    font-size: 26px;
+    font-weight: bold;
+    color: #7F1A1B;
+}
+
+html.access-text .access-image-description[hidden] {
+    display: none !important;
+}
+
+
+/* =====================================
+   GALLERY - REDUCED MOTION
+===================================== */
+
+html.access-motion .gal-marquee-track,
+html.access-text .gal-marquee-track {
+    transform: none !important;
+    white-space: normal !important;
+    width: auto !important;
+}
+
+html.access-motion .gal-unfold,
+html.access-text .gal-unfold {
+    animation: none !important;
+}
+
+
+/* =====================================
+   GALLERY - HIGH CONTRAST
+===================================== */
+
+html.access-contrast .gal-folder:focus-visible,
+html.access-contrast .gal-strip-slot:focus-visible,
+html.access-contrast .gal-retro-button:focus-visible {
+    outline: 3px solid #FFFF00 !important;
+}
+
+
+/* =====================================
+   GALLERY - MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .gal-video-transcript summary {
+        font-size: 12px;
+    }
+
+    .gal-transcript-content {
+        padding: 15px;
+    }
+
+    html.access-text .gal-folder-grid {
+        grid-template-columns: 1fr;
+    }
+
+    html.access-text .gal-photostrip {
+        width: 95% !important;
+    }
+
+}
+
+
+/* =====================================
+   DEVICE REDUCED MOTION PREFERENCE
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gal-unfold,
+    .gal-marquee-track {
+        animation: none !important;
+    }
+
+    .gal-marquee-track {
+        transform: none !important;
+        white-space: normal !important;
+        width: auto !important;
+    }
+
+}

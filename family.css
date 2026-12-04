@@ -1,0 +1,1271 @@
+
+/* =========================================
+   FAMILY PAGE - MY FOREVER HOME
+   ========================================= */
+
+.family-main {
+
+    --fam-cherry: #7F1A1B;
+    --fam-cream: #E2D8CB;
+    --fam-denim: #376484;
+    --fam-navy: #0A2845;
+    --fam-silver: #BFC8CD;
+    --fam-sky: #B1CFE4;
+    --fam-paper: #F8F3EA;
+
+    display: block;
+    visibility: visible;
+    opacity: 1;
+
+    width: 92%;
+    max-width: 1100px;
+    margin: 35px auto;
+
+    color: var(--fam-navy);
+    font-family: Georgia, serif;
+}
+
+.family-main * {
+    box-sizing: border-box;
+}
+
+.family-main [hidden] {
+    display: none !important;
+}
+
+/* =========================================
+   FAMILY ALBUM COVER
+   ========================================= */
+
+.fam-cover {
+
+    position: relative;
+
+    width: 75%;
+    max-width: 750px;
+
+    margin: 0 auto;
+    padding: 22px;
+
+    background-color: var(--fam-cream);
+
+    background-image:
+        repeating-linear-gradient(
+            45deg,
+            transparent,
+            transparent 8px,
+            #7F1A1B08 8px,
+            #7F1A1B08 9px
+        );
+
+    border: 6px double var(--fam-cherry);
+
+    box-shadow:
+        5px 5px 0 var(--fam-silver),
+        10px 10px 0 var(--fam-denim),
+        0 15px 25px #00000040;
+
+    text-align: center;
+}
+
+.fam-cover-label {
+
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+    color: var(--fam-cherry);
+
+    font-family: "Courier New", monospace;
+    font-size: 10px;
+    font-weight: bold;
+
+    border-bottom: 1px dashed var(--fam-cherry);
+    padding-bottom: 10px;
+}
+
+.fam-title {
+    margin: 15px auto 0;
+    padding: 0;
+}
+
+.fam-title img {
+
+    display: block;
+
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+
+    margin: auto;
+
+    filter: drop-shadow(0 4px 4px #00000030);
+}
+
+.fam-cover-subtitle {
+
+    color: var(--fam-cherry);
+
+    font-size: 19px;
+    font-style: italic;
+
+    margin: 5px 0 20px;
+}
+
+/* =========================================
+   MAIN FAMILY PHOTOGRAPH
+   ========================================= */
+
+.fam-cover-collage {
+    position: relative;
+    padding: 5px 0;
+}
+
+.fam-cover-frame {
+
+    position: relative;
+
+    width: 88%;
+    max-width: 580px;
+
+    margin: auto;
+
+    isolation: isolate;
+
+    transform: rotate(-2deg);
+    transition: transform 0.4s ease;
+}
+
+.fam-cover-frame:hover {
+    transform: rotate(0deg) scale(1.02);
+}
+
+.fam-cover-photo {
+
+    position: absolute;
+
+    left: 17%;
+    top: 22%;
+
+    width: 66%;
+    height: 57%;
+
+    object-fit: cover;
+    object-position: center;
+
+    z-index: 2;
+}
+
+.fam-frame-overlay {
+
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    z-index: 1;
+
+    pointer-events: none;
+}
+
+/* FLOATING DECORATIONS */
+
+.fam-floating-heart {
+
+    position: absolute;
+
+    width: 22%;
+    max-width: 125px;
+
+    right: -2%;
+    bottom: 0;
+
+    z-index: 4;
+
+    animation: fam-float 4s ease-in-out infinite;
+
+    filter: drop-shadow(3px 4px 3px #00000035);
+}
+
+.fam-stamp {
+
+    position: absolute;
+
+    width: 15%;
+    max-width: 95px;
+
+    left: 0;
+    bottom: 0;
+
+    z-index: 4;
+
+    transform: rotate(-12deg);
+}
+
+.fam-cover-caption {
+
+    margin: 15px auto;
+
+    color: var(--fam-cherry);
+
+    font-size: 17px;
+    font-style: italic;
+}
+
+.fam-cover-bottom {
+
+    padding-top: 12px;
+
+    border-top: 1px dashed var(--fam-cherry);
+
+    color: var(--fam-denim);
+
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   MOVING MARQUEE
+   ========================================= */
+
+.fam-marquee {
+
+    margin: 35px 0;
+
+    background: var(--fam-cherry);
+    color: var(--fam-cream);
+
+    border: 3px ridge var(--fam-silver);
+
+    overflow: hidden;
+
+    padding: 12px 0;
+
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.fam-marquee-track {
+
+    display: flex;
+    width: max-content;
+
+    animation: fam-marquee-scroll 24s linear infinite;
+}
+
+.fam-marquee-track span {
+    white-space: nowrap;
+    padding-right: 40px;
+}
+
+.fam-marquee:hover .fam-marquee-track {
+    animation-play-state: paused;
+}
+
+@keyframes fam-marquee-scroll {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* =========================================
+   GENERAL SECTION STYLING
+   ========================================= */
+
+.fam-introduction,
+.fam-members,
+.fam-letters,
+.fam-memories,
+.fam-closing {
+
+    margin: 35px auto;
+    padding: 35px 25px;
+
+    background: var(--fam-cream);
+
+    border: 4px double var(--fam-cherry);
+
+    box-shadow: 5px 5px 0 var(--fam-denim);
+
+    text-align: center;
+}
+
+.fam-small-label {
+
+    display: block;
+
+    color: var(--fam-denim);
+
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+.family-main section h2:not(.fam-title) {
+
+    margin: 15px 0;
+
+    color: var(--fam-cherry);
+
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 4vw, 36px);
+    font-style: italic;
+}
+
+.fam-divider {
+
+    margin: 15px 0;
+
+    color: var(--fam-cherry);
+
+    font-size: 20px;
+}
+
+.fam-section-subtitle {
+
+    margin: 10px 0 30px;
+
+    color: var(--fam-denim);
+
+    font-size: 15px;
+    font-style: italic;
+}
+
+.fam-introduction p {
+
+    max-width: 800px;
+
+    margin: 20px auto 0;
+
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   FAMILY MEMBER CARDS
+   ========================================= */
+
+.fam-members-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+
+    max-width: 850px;
+    margin: auto;
+}
+
+.fam-member-card {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-width: 0;
+
+    padding: 25px 20px;
+
+    background-color: var(--fam-paper);
+
+    background-image:
+        radial-gradient(#7F1A1B15 1px, transparent 1px);
+
+    background-size: 9px 9px;
+
+    border: 3px double var(--fam-cherry);
+
+    box-shadow: 4px 4px 0 var(--fam-silver);
+
+    transition: transform 0.3s ease;
+}
+
+.fam-member-card:hover {
+    transform: translateY(-5px);
+}
+
+.fam-member-number {
+
+    position: absolute;
+
+    top: 10px;
+    left: 10px;
+
+    font-family: "Courier New", monospace;
+    font-size: 10px;
+    font-weight: bold;
+
+    color: var(--fam-cherry);
+}
+
+/* =========================================
+   HEART-SHAPED PORTRAITS
+   ========================================= */
+
+.fam-portrait {
+
+    position: relative;
+
+    width: 85%;
+    max-width: 260px;
+
+    margin: 15px auto;
+
+    isolation: isolate;
+}
+
+.fam-portrait-photo {
+
+    position: absolute;
+
+    left: 10%;
+    top: 10%;
+
+    width: 80%;
+    height: 80%;
+
+    object-fit: cover;
+    object-position: center;
+
+    clip-path: polygon(
+        50% 17%,
+        35% 3%,
+        20% 2%,
+        7% 12%,
+        0% 30%,
+        5% 48%,
+        18% 65%,
+        50% 100%,
+        82% 65%,
+        95% 48%,
+        100% 30%,
+        93% 12%,
+        80% 2%,
+        65% 3%
+    );
+
+    z-index: 1;
+}
+
+.fam-heart-frame {
+
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    z-index: 2;
+
+    pointer-events: none;
+}
+
+.fam-member-card h3 {
+
+    color: var(--fam-cherry);
+
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-style: italic;
+
+    margin: 10px 0;
+}
+
+.fam-role {
+
+    color: var(--fam-denim);
+
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+.fam-member-info {
+
+    width: 100%;
+
+    margin: 18px 0;
+    padding: 12px;
+
+    background: var(--fam-cream);
+
+    border: 1px dashed var(--fam-cherry);
+}
+
+.fam-member-info p {
+
+    margin: 7px 0;
+
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.fam-member-info strong {
+    color: var(--fam-cherry);
+}
+
+.fam-member-description {
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin: 0 0 20px;
+}
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+
+.fam-letter-button,
+.fam-page-navigation a {
+
+    display: inline-block;
+
+    background: var(--fam-cherry);
+    color: #FFFFFF;
+
+    padding: 10px 15px;
+
+    border: 3px ridge var(--fam-silver);
+
+    box-shadow: 3px 3px 0 var(--fam-denim);
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    font-weight: bold;
+
+    text-decoration: none;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.fam-letter-button {
+    margin-top: auto;
+}
+
+.fam-letter-button:hover,
+.fam-page-navigation a:hover {
+
+    background: var(--fam-denim);
+    color: var(--fam-cream);
+
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   INTERACTIVE ENVELOPES
+   ========================================= */
+
+.fam-envelope-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+.fam-envelope {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-width: 0;
+
+    padding: 15px;
+
+    background: transparent;
+
+    border: none;
+
+    cursor: pointer;
+
+    transition: transform 0.4s ease;
+}
+
+.fam-envelope img {
+
+    display: block;
+
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+
+    margin: 0 auto 15px;
+
+    filter: drop-shadow(3px 5px 4px #00000035);
+}
+
+.fam-envelope:hover {
+    transform: translateY(-10px) rotate(-3deg);
+}
+
+.fam-envelope strong {
+
+    color: var(--fam-cherry);
+
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-style: italic;
+}
+
+.fam-envelope span {
+
+    margin-top: 8px;
+
+    color: var(--fam-denim);
+
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+}
+
+/* =========================================
+   LETTER POP-UP
+   ========================================= */
+
+.fam-letter-dialog,
+.fam-photo-dialog {
+
+    position: fixed;
+
+    padding: 0;
+
+    max-width: 90vw;
+    max-height: 90vh;
+
+    border: 4px ridge #BFC8CD;
+
+    background: #E2D8CB;
+
+    box-shadow: 8px 8px 0 #0A2845;
+
+    overflow: auto;
+}
+
+.fam-letter-dialog {
+    width: 500px;
+}
+
+.fam-letter-dialog::backdrop,
+.fam-photo-dialog::backdrop {
+
+    background: #0A2845D9;
+    backdrop-filter: blur(5px);
+}
+
+.fam-letter-paper {
+
+    box-sizing: border-box;
+
+    min-height: 570px;
+
+    padding: 130px 15% 80px;
+
+    background-color: #F8F3EA;
+
+    background-image:
+        url("images/family-letter.png");
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    text-align: left;
+}
+
+.fam-letter-paper h2 {
+
+    color: #7F1A1B;
+
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-style: italic;
+
+    margin: 0 0 20px;
+}
+
+.fam-letter-paper p {
+
+    color: #0A2845;
+
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.fam-close {
+
+    position: absolute;
+
+    top: 10px;
+    right: 10px;
+
+    width: 35px;
+    height: 35px;
+
+    background: #7F1A1B;
+    color: #FFFFFF;
+
+    border: 3px ridge #BFC8CD;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    z-index: 10;
+}
+
+/* =========================================
+   FAMILY MEMORIES SCRAPBOOK
+   ========================================= */
+
+.fam-memory-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+
+    max-width: 750px;
+
+    margin: auto;
+}
+
+.fam-polaroid {
+
+    width: 100%;
+    max-width: 300px;
+
+    margin: 10px auto;
+    padding: 12px 12px 20px;
+
+    background: #FFFFFF;
+
+    border: 1px solid var(--fam-silver);
+
+    box-shadow: 5px 6px 10px #00000030;
+
+    transform: rotate(-3deg);
+
+    transition: transform 0.4s ease;
+}
+
+.fam-polaroid:nth-child(even) {
+    transform: rotate(3deg);
+}
+
+.fam-polaroid:hover {
+    transform: rotate(0deg) scale(1.04);
+}
+
+.fam-memory-button {
+
+    display: block;
+
+    width: 100%;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+
+    cursor: zoom-in;
+}
+
+.fam-polaroid img {
+
+    display: block;
+
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+}
+
+.fam-polaroid figcaption {
+
+    margin-top: 15px;
+
+    color: var(--fam-cherry);
+
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-style: italic;
+}
+
+.fam-gallery-hint {
+
+    margin-top: 25px;
+
+    color: var(--fam-denim);
+
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+}
+
+/* ENLARGED PHOTOGRAPH */
+
+.fam-photo-dialog img {
+
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    max-width: 85vw;
+    max-height: 80vh;
+
+    object-fit: contain;
+}
+
+/* =========================================
+   CLOSING LETTER
+   ========================================= */
+
+.fam-closing {
+
+    position: relative;
+
+    max-width: 800px;
+
+    padding: 40px 30px;
+}
+
+.fam-closing-ribbon {
+
+    display: block;
+
+    width: 120px;
+    height: auto;
+
+    margin: 0 auto 15px;
+}
+
+.fam-closing p {
+
+    max-width: 600px;
+
+    margin: 20px auto;
+
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.fam-signature {
+
+    color: #7F1A1B !important;
+
+    font-family: Georgia, serif;
+    font-size: 22px !important;
+    font-style: italic;
+}
+
+.fam-closing-heart {
+
+    display: block;
+
+    width: 100px;
+    height: auto;
+
+    margin: 15px auto 0;
+
+    animation: fam-float 4s ease-in-out infinite;
+}
+
+/* =========================================
+   PAGE NAVIGATION
+   ========================================= */
+
+.fam-page-navigation {
+
+    display: flex;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin: 35px auto;
+}
+
+/* =========================================
+   ANIMATIONS
+   ========================================= */
+
+@keyframes fam-float {
+
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-10px) rotate(5deg);
+    }
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.family-main button:focus-visible,
+.family-main a:focus-visible,
+.fam-close:focus-visible {
+
+    outline: 3px solid #376484;
+    outline-offset: 4px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 900px) {
+
+    .fam-cover {
+        width: 90%;
+    }
+
+    .fam-members-grid {
+        gap: 20px;
+    }
+
+    .fam-envelope-grid {
+        gap: 10px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    .family-main {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .fam-cover {
+        width: 95%;
+        padding: 12px;
+    }
+
+    .fam-cover-label {
+        font-size: 8px;
+    }
+
+    .fam-cover-subtitle {
+        font-size: 15px;
+    }
+
+    .fam-cover-frame {
+        width: 95%;
+    }
+
+    .fam-introduction,
+    .fam-members,
+    .fam-letters,
+    .fam-memories,
+    .fam-closing {
+        padding: 25px 15px;
+    }
+
+    .fam-members-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fam-member-card {
+        max-width: 350px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .fam-portrait {
+        max-width: 220px;
+    }
+
+    .fam-envelope-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fam-envelope img {
+        max-width: 220px;
+    }
+
+    .fam-memory-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fam-polaroid {
+        max-width: 270px;
+    }
+
+    .fam-polaroid img {
+        height: 200px;
+    }
+
+    .fam-letter-paper {
+        min-height: 530px;
+        padding: 100px 15% 65px;
+    }
+
+    .fam-letter-paper p {
+        font-size: 14px;
+    }
+
+    .fam-letter-paper h2 {
+        font-size: 23px;
+    }
+
+    .fam-page-navigation a {
+        font-size: 10px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .family-main *,
+    .family-main *::before,
+    .family-main *::after {
+
+        animation: none !important;
+        transition: none !important;
+    }
+}
+.fam-cover-photo {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    width: 66%;
+    height: 57%;
+
+    transform: translate(-50%, -50%);
+
+    object-fit: cover;
+    object-position: center 70%;
+
+    z-index: 2;
+}
+/* =========================================
+   FAMILY - DUAL LANGUAGE
+   ========================================= */
+
+/* HIDE MALAY SUBTITLE IN ENGLISH MODE */
+
+html[lang="en"] .malay-subtitle {
+
+    display: none;
+}
+
+html[lang="ms"] .malay-subtitle {
+
+    display: block;
+}
+
+
+/* MALAY FAMILY ALBUM TITLE */
+
+.family-main .malay-subtitle {
+
+    color: #7F1A1B;
+
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+
+    text-align: center;
+
+    margin: 8px auto;
+
+    line-height: 1.5;
+}
+
+
+/* MALAY ALBUM LABELS */
+
+html[lang="ms"] .fam-cover-label {
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    font-size: 11px;
+}
+
+html[lang="ms"] .fam-cover-bottom {
+
+    font-size: 11px;
+
+    line-height: 1.6;
+}
+
+
+/* MALAY FAMILY MEMBER CARDS */
+
+html[lang="ms"] .fam-member-card h3 {
+
+    line-height: 1.4;
+
+    overflow-wrap: break-word;
+}
+
+html[lang="ms"] .fam-role {
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+    white-space: normal;
+}
+
+html[lang="ms"] .fam-member-info p {
+
+    line-height: 1.7;
+
+    overflow-wrap: break-word;
+}
+
+html[lang="ms"] .fam-member-description {
+
+    line-height: 1.8;
+
+    overflow-wrap: break-word;
+}
+
+
+/* MALAY LETTER BUTTONS */
+
+html[lang="ms"] .fam-letter-button {
+
+    white-space: normal;
+
+    line-height: 1.5;
+
+    font-size: 12px;
+}
+
+
+/* MALAY ENVELOPE LABELS */
+
+html[lang="ms"] .fam-envelope strong {
+
+    font-size: 17px;
+
+    line-height: 1.5;
+}
+
+html[lang="ms"] .fam-envelope span {
+
+    font-size: 11px;
+}
+
+
+/* MALAY LETTER POP-UP */
+
+html[lang="ms"] .fam-letter-paper h2 {
+
+    font-size: 25px;
+
+    line-height: 1.4;
+}
+
+html[lang="ms"] #fam-letter-text {
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    overflow-wrap: break-word;
+}
+
+.fam-letter-dialog {
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+}
+
+
+/* MALAY SECTION HEADINGS */
+
+html[lang="ms"] .fam-small-label {
+
+    white-space: normal;
+
+    line-height: 1.6;
+}
+
+html[lang="ms"] .fam-introduction p,
+html[lang="ms"] .fam-closing p {
+
+    line-height: 1.9;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .family-main .malay-subtitle {
+
+        font-size: 14px;
+    }
+
+    html[lang="ms"] .fam-cover-label {
+
+        font-size: 9px;
+    }
+
+    html[lang="ms"] .fam-cover-bottom {
+
+        font-size: 9px;
+    }
+
+    html[lang="ms"] .fam-envelope strong {
+
+        font-size: 14px;
+    }
+
+    html[lang="ms"] .fam-letter-paper h2 {
+
+        font-size: 20px;
+    }
+
+    html[lang="ms"] #fam-letter-text {
+
+        font-size: 13px;
+
+        line-height: 1.8;
+    }
+
+    html[lang="ms"] .fam-letter-button {
+
+        font-size: 11px;
+    }
+
+}

@@ -1,0 +1,6526 @@
+
+/* =========================
+   NELLY'S WORLD
+   CHERRY DENIM Y2K THEME
+   ========================= */
+
+
+/* COLOUR PALETTE */
+
+:root {
+    --sky-blue: #B1CFE4;
+    --blue-jeans: #376484;
+    --black-cherry: #7F1A1B;
+    --dark-blue: #0A2845;
+    --silver: #BFC8CD;
+    --oat-silk: #E2D8CB;
+}
+
+
+/* GENERAL WEBSITE STYLE */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    background-color: var(--dark-blue);
+    background-image: url("images/denim-texture.jpg");
+    background-size: 500px;
+    background-repeat: repeat;
+
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: var(--oat-silk);
+}
+
+
+/* HEADER */
+
+header {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    color: var(--silver);
+}
+
+
+/* LIQUID CHROME TITLE */
+
+.chrome-title {
+    font-family: "Arial Rounded MT Bold",
+                 "Arial Black", sans-serif;
+
+    font-size: clamp(38px, 8vw, 100px);
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: -3px;
+
+    margin: 25px 0 5px;
+
+    background: linear-gradient(
+        to bottom,
+        #ffffff 0%,
+        #bfc8cd 20%,
+        #ffffff 40%,
+        #727c86 50%,
+        #e8edf0 65%,
+        #ffffff 80%,
+        #89949e 100%
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    -webkit-text-stroke: 1px #dce2e6;
+
+    filter: drop-shadow(4px 5px 2px #061a2b);
+}
+
+.tagline {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+
+/* NAVIGATION BAR */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    max-width: 1100px;
+    margin: 10px auto 30px;
+
+    background-color: var(--black-cherry);
+    border: 3px ridge var(--silver);
+
+    padding: 10px;
+    gap: 5px;
+}
+
+nav a {
+    color: var(--oat-silk);
+    text-decoration: none;
+    text-transform: uppercase;
+
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    font-weight: bold;
+
+    padding: 12px 18px;
+
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: var(--oat-silk);
+    color: var(--black-cherry);
+}
+
+
+/* MAIN LAYOUT */
+
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+/* VINTAGE POLAROID */
+
+.polaroid {
+    background-color: var(--oat-silk);
+    padding: 15px 15px 5px;
+
+    color: var(--black-cherry);
+
+    transform: rotate(-3deg);
+    box-shadow: 5px 5px 12px #061a2b;
+
+    transition: transform 0.3s;
+}
+
+.polaroid:hover {
+    transform: rotate(0deg);
+}
+
+.polaroid img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+
+    background-color: var(--sky-blue);
+    border: 2px solid var(--black-cherry);
+}
+
+.polaroid p {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 20px;
+}
+
+
+/* MUSIC BOX */
+
+.music-box {
+    background-color: var(--blue-jeans);
+    border: 2px dashed var(--oat-silk);
+
+    padding: 20px;
+    text-align: center;
+
+    box-shadow: 4px 4px 8px #061a2b;
+}
+
+.music-box h3 {
+    font-family: "Courier New", monospace;
+    font-size: 15px;
+    margin-top: 0;
+}
+
+.music-controls {
+    font-size: 22px;
+    padding: 12px;
+    color: var(--silver);
+}
+
+.music-box small {
+    font-style: italic;
+}
+
+
+/* QUOTE BOX */
+
+.quote-box {
+    background-color: var(--black-cherry);
+    border: 2px dashed var(--oat-silk);
+
+    padding: 15px;
+    text-align: center;
+
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+
+/* RETRO COMPUTER WINDOW */
+
+.retro-window {
+    background-color: var(--silver);
+    border: 4px ridge #ffffff;
+
+    box-shadow: 6px 6px 12px #061a2b;
+}
+
+.window-bar {
+    display: flex;
+    justify-content: space-between;
+
+    background: linear-gradient(
+        to right,
+        var(--dark-blue),
+        var(--blue-jeans)
+    );
+
+    padding: 10px;
+
+    font-family: "Courier New", monospace;
+    color: white;
+    font-size: 14px;
+}
+
+.window-content {
+    background-color: var(--oat-silk);
+    color: var(--dark-blue);
+
+    padding: 30px;
+}
+
+.window-content h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 38px;
+
+    color: var(--black-cherry);
+    margin-top: 0;
+}
+
+.window-content p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.signature {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: var(--black-cherry);
+}
+
+
+/* DENIM POCKET DECORATION */
+
+.denim-pocket {
+    position: relative;
+
+    margin-top: 25px;
+    padding: 20px;
+
+    text-align: center;
+
+    background-color: var(--blue-jeans);
+    border: 2px dashed var(--oat-silk);
+}
+
+.denim-pocket img {
+    width: 100%;
+    max-width: 400px;
+}
+
+.denim-pocket p {
+    font-family: Georgia, serif;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+
+/* CHERRY BANNER */
+
+.cherry-banner {
+    background-color: var(--black-cherry);
+
+    margin-top: 20px;
+    padding: 15px;
+
+    text-align: center;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    border: 2px solid var(--silver);
+}
+
+
+/* QUICK LINKS */
+
+.quick-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 20px;
+
+    gap: 20px;
+}
+
+.quick-links a {
+    display: block;
+
+    background-color: var(--blue-jeans);
+    border: 2px dashed var(--oat-silk);
+
+    color: var(--oat-silk);
+    text-decoration: none;
+    text-align: center;
+
+    padding: 25px;
+    font-family: Georgia, serif;
+
+    transition: 0.3s;
+}
+
+.quick-links a span {
+    display: block;
+    font-size: 35px;
+    color: var(--silver);
+    margin-bottom: 10px;
+}
+
+.quick-links a:hover {
+    background-color: var(--black-cherry);
+    transform: translateY(-5px);
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: var(--dark-blue);
+    border-top: 2px dashed var(--silver);
+
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 700px) {
+
+    .main-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        max-width: 350px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .quick-links {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .window-content {
+        padding: 20px;
+    }
+
+    .chrome-title {
+        letter-spacing: -1px;
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        transition: none !important;
+    }
+
+    .quick-links a:hover {
+        transform: none;
+    }
+
+}
+
+/* CUSTOM NELLY'S WORLD LOGO */
+
+.website-logo {
+    width: 95%;
+    max-width: 950px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+
+    filter: drop-shadow(5px 5px 5px #061a2b);
+}
+
+/* =========================================
+   BIODATA PAGE START
+   ========================================= */
+
+
+/* BIODATA COLOUR PALETTE */
+
+.biodata-page {
+    --sky-blue: #B1CFE4;
+    --blue-jeans: #376484;
+    --black-cherry: #7F1A1B;
+    --dark-blue: #0A2845;
+    --silver: #BFC8CD;
+    --oat-silk: #E2D8CB;
+
+    color: var(--oat-silk);
+    line-height: 1.6;
+}
+
+.biodata-page * {
+    box-sizing: border-box;
+}
+
+
+/* 01. BIODATA PAGE HEADING */
+
+.biodata-page .page-heading {
+    text-align: center;
+
+    margin: 45px auto 20px;
+    padding: 20px;
+}
+
+.biodata-page .page-heading span {
+    color: var(--silver);
+
+    font-size: 20px;
+    letter-spacing: 5px;
+}
+
+.biodata-page .page-heading h2 {
+    color: var(--oat-silk);
+
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: clamp(35px, 6vw, 60px);
+
+    margin: 10px 0;
+
+    text-shadow: 4px 4px 0 var(--black-cherry);
+}
+
+.biodata-page .page-heading p {
+    color: var(--sky-blue);
+
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+
+    letter-spacing: 2px;
+}
+
+
+/* 02. BIODATA MAIN LAYOUT */
+
+.biodata-container {
+    display: grid;
+
+    grid-template-columns: 280px minmax(0, 1fr);
+
+    align-items: start;
+
+    gap: 30px;
+
+    max-width: 1200px;
+
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.biodata-sidebar {
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+
+    min-width: 0;
+}
+
+.biodata-content {
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+
+    min-width: 0;
+}
+
+
+/* 03. POLAROID PROFILE PHOTO */
+
+.bio-polaroid {
+    position: relative;
+
+    background-color: var(--oat-silk);
+    color: var(--black-cherry);
+
+    padding: 12px 12px 20px;
+
+    text-align: center;
+
+    box-shadow: 5px 5px 12px #061a2b;
+
+    transform: rotate(-3deg);
+
+    transition: transform 0.3s ease;
+}
+
+.bio-polaroid img {
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 3 / 4;
+
+    object-fit: cover;
+
+    border: 1px solid var(--silver);
+}
+
+.bio-polaroid p {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 18px;
+
+    margin: 12px 0 0;
+}
+
+.bio-polaroid:hover {
+    transform: rotate(0deg);
+}
+
+
+/* STRIPED SCRAPBOOK TAPE */
+
+.bio-polaroid::before {
+    content: "";
+
+    position: absolute;
+
+    top: -12px;
+    left: 50%;
+
+    width: 85px;
+    height: 25px;
+
+    background: repeating-linear-gradient(
+        45deg,
+        #7F1A1B,
+        #7F1A1B 5px,
+        #E2D8CB 5px,
+        #E2D8CB 10px
+    );
+
+    opacity: 0.9;
+
+    transform: translateX(-50%) rotate(-5deg);
+}
+
+
+/* 04. DENIM PROFILE POCKET */
+
+.biodata-page .profile-pocket {
+    background-color: var(--blue-jeans);
+
+    background-image: url("images/denim-texture.jpg");
+    background-size: 300px;
+
+    color: var(--oat-silk);
+
+    padding: 20px;
+
+    border: 2px dashed var(--oat-silk);
+
+    border-radius: 5px 5px 40px 40px;
+
+    box-shadow: 5px 5px 10px #061a2b;
+}
+
+.biodata-page .profile-pocket img {
+    display: block;
+
+    width: 100%;
+    max-width: 230px;
+
+    margin: 0 auto 15px;
+}
+
+.biodata-page .profile-pocket h3 {
+    font-family: Georgia, serif;
+    font-style: italic;
+
+    text-align: center;
+}
+
+.biodata-page .profile-pocket ul {
+    list-style: none;
+
+    padding: 0;
+    margin: 15px 0;
+}
+
+.biodata-page .profile-pocket li {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+
+    padding: 10px 0;
+
+    border-bottom: 1px dashed var(--silver);
+}
+
+.biodata-page .profile-pocket li:last-child {
+    border-bottom: none;
+}
+
+
+/* 05. RETRO COMPUTER WINDOW */
+
+.biodata-page .retro-window {
+    background-color: var(--silver);
+
+    border: 4px ridge #ffffff;
+
+    box-shadow: 6px 6px 12px #061a2b;
+}
+
+.biodata-page .window-bar {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+
+    background: linear-gradient(
+        to right,
+        var(--dark-blue),
+        var(--blue-jeans)
+    );
+
+    color: #ffffff;
+
+    padding: 10px 15px;
+
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+
+    border-bottom: 2px solid var(--silver);
+}
+
+.biodata-page .window-content {
+    background-color: var(--oat-silk);
+    color: var(--dark-blue);
+
+    padding: 30px;
+}
+
+.biodata-page .window-content h2 {
+    color: var(--black-cherry);
+
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 32px;
+
+    margin: 0 0 15px;
+}
+
+
+/* 06. BIODATA INFORMATION TABLE */
+
+.biodata-page .biodata-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 25px;
+
+    font-size: 14px;
+}
+
+.biodata-page .biodata-table th,
+.biodata-page .biodata-table td {
+    padding: 14px 12px;
+
+    text-align: left;
+    vertical-align: top;
+
+    border-bottom: 1px dashed var(--blue-jeans);
+
+    overflow-wrap: anywhere;
+}
+
+.biodata-page .biodata-table th {
+    width: 35%;
+
+    color: var(--black-cherry);
+
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+.biodata-page .biodata-table td {
+    color: var(--dark-blue);
+}
+
+.biodata-page .biodata-table tr:nth-child(even) {
+    background-color: #B1CFE433;
+}
+
+.biodata-page .biodata-table tr:hover {
+    background-color: #B1CFE466;
+}
+
+
+/* 07. ABOUT ME CARD */
+
+.biodata-page .about-me-card {
+    background-color: var(--black-cherry);
+    color: var(--oat-silk);
+
+    padding: 30px;
+
+    border: 4px double var(--oat-silk);
+
+    box-shadow: 5px 5px 12px #061a2b;
+}
+
+.biodata-page .about-me-card h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 30px;
+
+    margin-top: 0;
+}
+
+.biodata-page .about-me-card p {
+    font-size: 15px;
+
+    line-height: 1.9;
+}
+
+.biodata-page .about-signature {
+    font-family: Georgia, serif;
+    font-style: italic;
+
+    text-align: right;
+
+    margin-top: 25px;
+}
+
+
+/* 08. FAVOURITE COLOUR CARD */
+
+.biodata-page .colour-card {
+    background-color: var(--oat-silk);
+    color: var(--black-cherry);
+
+    padding: 20px;
+
+    text-align: center;
+
+    border: 4px double var(--black-cherry);
+
+    box-shadow: 5px 5px 10px #061a2b;
+}
+
+.biodata-page .colour-card h3 {
+    font-family: Georgia, serif;
+    font-style: italic;
+
+    margin-top: 0;
+}
+
+.biodata-page .colour-palette {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+}
+
+.biodata-page .colour-palette div {
+    flex: 1;
+    min-width: 0;
+}
+
+.biodata-page .colour-circle {
+    display: block;
+
+    width: 100%;
+    max-width: 65px;
+
+    aspect-ratio: 1 / 1;
+
+    margin: auto;
+
+    border-radius: 50%;
+    border: 3px solid #ffffff;
+
+    box-shadow: 2px 3px 5px #00000033;
+}
+
+.biodata-page .maroon {
+    background-color: #800000;
+}
+
+.biodata-page .sage {
+    background-color: #A8B5A2;
+}
+
+.biodata-page .yellow {
+    background-color: #F5E6A3;
+}
+
+.biodata-page .colour-palette p {
+    font-family: Georgia, serif;
+    font-size: 12px;
+}
+
+
+/* 09. FUN FACT CARD */
+
+.biodata-page .fun-fact-card {
+    background-color: var(--oat-silk);
+    color: var(--black-cherry);
+
+    border: 3px dashed var(--black-cherry);
+
+    padding: 25px;
+
+    text-align: center;
+
+    box-shadow: 5px 5px 10px #061a2b;
+}
+
+.biodata-page .fun-fact-card h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 28px;
+
+    margin: 10px 0;
+}
+
+.biodata-page .fun-fact-card p {
+    color: var(--dark-blue);
+
+    line-height: 1.8;
+}
+
+.biodata-page .fun-fact-star {
+    font-size: 35px;
+
+    color: var(--black-cherry);
+}
+
+
+/* 10. FAVOURITE THINGS SECTION */
+
+.biodata-page .favourites-section {
+    max-width: 1200px;
+
+    margin: 50px auto;
+    padding: 35px 25px;
+
+    background-color: var(--oat-silk);
+    color: var(--dark-blue);
+
+    border: 5px double var(--black-cherry);
+
+    box-shadow: 6px 6px 15px #061a2b;
+}
+
+.biodata-page .favourites-section h2 {
+    color: var(--black-cherry);
+
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 35px;
+
+    text-align: center;
+
+    margin: 0 0 10px;
+}
+
+.biodata-page .favourites-subtitle {
+    color: var(--blue-jeans);
+
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+
+/* 11. SCRAPBOOK PHOTO GRID */
+
+.biodata-page .favourites-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 30px 20px;
+}
+
+.biodata-page .favourite-card {
+    position: relative;
+
+    background-color: #ffffff;
+    color: var(--dark-blue);
+
+    padding: 12px 12px 20px;
+
+    text-align: center;
+
+    border: 1px solid var(--silver);
+
+    box-shadow: 4px 4px 8px #00000033;
+
+    transform: rotate(-2deg);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.biodata-page .favourite-card:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.biodata-page .favourite-card img {
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 4 / 5;
+
+    object-fit: cover;
+
+    border: 1px solid var(--silver);
+}
+
+.biodata-page .favourite-card h3 {
+    color: var(--black-cherry);
+
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 20px;
+
+    margin: 15px 0 5px;
+}
+
+.biodata-page .favourite-card p {
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    margin: 5px 0;
+}
+
+.biodata-page .favourite-card:hover {
+    transform: rotate(0deg) translateY(-7px);
+
+    box-shadow: 6px 8px 15px #00000044;
+
+    z-index: 2;
+}
+
+
+/* SCRAPBOOK TAPE DECORATION */
+
+.biodata-page .favourite-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: -12px;
+    left: 50%;
+
+    width: 65px;
+    height: 22px;
+
+    background: repeating-linear-gradient(
+        45deg,
+        #7F1A1B,
+        #7F1A1B 4px,
+        #E2D8CB 4px,
+        #E2D8CB 8px
+    );
+
+    opacity: 0.85;
+
+    transform: translateX(-50%) rotate(-5deg);
+
+    z-index: 1;
+}
+
+
+/* 12. RETRO PLAYLIST WINDOW */
+
+.biodata-page .playlist-section {
+    max-width: 850px;
+
+    margin: 40px auto;
+
+    background-color: var(--silver);
+
+    border: 4px ridge #ffffff;
+
+    box-shadow: 6px 6px 12px #061a2b;
+}
+
+.biodata-page .playlist-content {
+    padding: 30px;
+
+    background-color: var(--blue-jeans);
+
+    background-image: url("images/denim-texture.jpg");
+    background-size: 400px;
+
+    color: var(--oat-silk);
+}
+
+.biodata-page .playlist-heading {
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin-bottom: 25px;
+}
+
+.biodata-page .playlist-heading h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 35px;
+
+    margin: 0;
+}
+
+.biodata-page .playlist-heading p {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+}
+
+
+/* 13. ANIMATED CHROME CD */
+
+.biodata-page .cd-disc {
+    position: relative;
+
+    width: 100px;
+    height: 100px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+
+    background: conic-gradient(
+        #ffffff,
+        #BFC8CD,
+        #A8B5A2,
+        #ffffff,
+        #B1CFE4,
+        #F5E6A3,
+        #BFC8CD,
+        #ffffff
+    );
+
+    box-shadow: 4px 4px 10px #061a2b;
+
+    animation: biodata-spin-cd 10s linear infinite;
+}
+
+.biodata-page .cd-disc::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 8px;
+
+    border-radius: 50%;
+
+    border: 1px solid #ffffff88;
+
+    box-shadow:
+        inset 0 0 0 7px #ffffff22,
+        inset 0 0 0 14px #ffffff22,
+        inset 0 0 0 21px #ffffff22;
+}
+
+.biodata-page .cd-disc::after {
+    content: "";
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 20px;
+    height: 20px;
+
+    background-color: var(--dark-blue);
+
+    border: 4px solid var(--silver);
+    border-radius: 50%;
+
+    transform: translate(-50%, -50%);
+}
+
+@keyframes biodata-spin-cd {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* 14. FAVOURITE ARTIST LIST */
+
+.biodata-page .artist-list {
+    list-style: none;
+
+    counter-reset: artist;
+
+    padding: 0;
+    margin: 0;
+}
+
+.biodata-page .artist-list li {
+    counter-increment: artist;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    background-color: var(--dark-blue);
+
+    border: 1px solid var(--silver);
+
+    padding: 15px;
+    margin-bottom: 10px;
+
+    font-family: "Courier New", monospace;
+
+    transition: background-color 0.3s ease;
+}
+
+.biodata-page .artist-list li::before {
+    content: counter(artist, decimal-leading-zero);
+
+    color: var(--sky-blue);
+
+    font-weight: bold;
+}
+
+.biodata-page .artist-list li span:last-child {
+    margin-left: auto;
+
+    color: var(--silver);
+}
+
+.biodata-page .artist-list li:hover {
+    background-color: var(--black-cherry);
+}
+
+.biodata-page .playlist-bottom {
+    background-color: var(--black-cherry);
+
+    padding: 12px;
+    margin-top: 20px;
+
+    text-align: center;
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+
+    border: 2px dashed var(--oat-silk);
+}
+
+
+/* 15. PERSONAL DREAM SECTION */
+
+.biodata-page .personal-quote {
+    max-width: 850px;
+
+    margin: 45px auto;
+    padding: 35px 25px;
+
+    background-color: var(--black-cherry);
+    color: var(--oat-silk);
+
+    text-align: center;
+
+    border: 5px double var(--oat-silk);
+
+    box-shadow: 5px 5px 12px #061a2b;
+}
+
+.biodata-page .personal-quote span {
+    font-size: 25px;
+
+    letter-spacing: 8px;
+
+    color: var(--silver);
+}
+
+.biodata-page .personal-quote blockquote {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: clamp(25px, 4vw, 38px);
+
+    margin: 20px 0;
+}
+
+.biodata-page .personal-quote p {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+}
+
+
+/* 16. PAGE NAVIGATION BUTTONS */
+
+.biodata-page .page-navigation {
+    display: flex;
+
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    max-width: 1200px;
+
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.biodata-page .page-navigation a {
+    background-color: var(--oat-silk);
+    color: var(--black-cherry);
+
+    padding: 12px 22px;
+
+    border: 2px dashed var(--black-cherry);
+
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    box-shadow: 4px 4px 0 #061a2b;
+
+    transition: 0.3s ease;
+}
+
+.biodata-page .page-navigation a:hover {
+    background-color: var(--black-cherry);
+    color: var(--oat-silk);
+
+    border-color: var(--oat-silk);
+
+    transform: translateY(-3px);
+}
+
+
+/* 17. TABLET RESPONSIVE DESIGN */
+
+@media screen and (max-width: 1000px) {
+
+    .biodata-container {
+        grid-template-columns: 230px minmax(0, 1fr);
+
+        gap: 20px;
+    }
+
+    .biodata-page .favourites-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .biodata-page .favourites-section,
+    .biodata-page .playlist-section,
+    .biodata-page .personal-quote {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+}
+
+
+/* 18. MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 700px) {
+
+    .biodata-container {
+        grid-template-columns: 1fr;
+
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+
+    .biodata-sidebar {
+        max-width: 350px;
+        width: 100%;
+
+        margin: 0 auto;
+    }
+
+    .bio-polaroid {
+        max-width: 280px;
+        width: 100%;
+
+        margin: 0 auto;
+    }
+
+    .biodata-page .window-content {
+        padding: 20px;
+    }
+
+    .biodata-page .window-content h2 {
+        font-size: 25px;
+    }
+
+    .biodata-page .window-bar {
+        font-size: 11px;
+    }
+
+    .biodata-page .biodata-table {
+        font-size: 12px;
+    }
+
+    .biodata-page .biodata-table th,
+    .biodata-page .biodata-table td {
+        padding: 12px 6px;
+    }
+
+    .biodata-page .page-heading h2 {
+        font-size: 38px;
+    }
+
+    .biodata-page .page-heading p {
+        font-size: 11px;
+    }
+
+    .biodata-page .about-me-card {
+        padding: 20px;
+    }
+
+    .biodata-page .about-me-card h2 {
+        font-size: 25px;
+    }
+
+    .biodata-page .favourites-section {
+        margin: 30px 15px;
+        padding: 25px 15px;
+    }
+
+    .biodata-page .favourites-section h2 {
+        font-size: 27px;
+    }
+
+    .biodata-page .favourites-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 25px 15px;
+    }
+
+    .biodata-page .favourite-card {
+        padding: 8px 8px 15px;
+    }
+
+    .biodata-page .favourite-card h3 {
+        font-size: 17px;
+    }
+
+    .biodata-page .favourite-card p {
+        font-size: 12px;
+    }
+
+    .biodata-page .playlist-section {
+        margin: 30px 15px;
+    }
+
+    .biodata-page .playlist-content {
+        padding: 20px;
+    }
+
+    .biodata-page .playlist-heading {
+        gap: 15px;
+    }
+
+    .biodata-page .playlist-heading h2 {
+        font-size: 25px;
+    }
+
+    .biodata-page .cd-disc {
+        width: 70px;
+        height: 70px;
+    }
+
+    .biodata-page .artist-list li {
+        font-size: 13px;
+    }
+
+    .biodata-page .personal-quote {
+        margin: 30px 15px;
+        padding: 25px 15px;
+    }
+
+    .biodata-page .page-navigation {
+        justify-content: center;
+    }
+
+}
+
+
+@media screen and (max-width: 380px) {
+
+    .biodata-page .favourites-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .biodata-page .favourite-card {
+        max-width: 260px;
+        width: 100%;
+
+        margin: 0 auto;
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .biodata-page .cd-disc {
+        animation: none;
+    }
+
+    .biodata-page * {
+        transition: none;
+    }
+
+}
+
+
+/* =========================================
+   BIODATA PAGE END
+   ========================================= */
+
+
+/* =========================================
+   BIODATA LATEST UPDATES
+   ========================================= */
+
+
+/* 01. BIODATA TABLE ALIGNMENT */
+
+.biodata-page .biodata-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+.biodata-page .biodata-table th {
+    text-align: left;
+    vertical-align: top;
+
+    width: 32%;
+
+    padding: 12px 15px 12px 0;
+
+    color: #7F1A1B;
+    font-weight: bold;
+
+    border-bottom: 1px dashed #BFC8CD;
+}
+
+.biodata-page .biodata-table td {
+    text-align: left;
+    vertical-align: top;
+
+    padding: 12px 10px;
+
+    color: #0A2845;
+
+    border-bottom: 1px dashed #BFC8CD;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* 02. ANIMATED DENIM PROFILE FRAME */
+
+.denim-profile-frame {
+    position: relative;
+
+    width: 100%;
+    max-width: 350px;
+
+    margin: 25px auto;
+
+    animation: denim-float 4s ease-in-out infinite;
+}
+
+.denim-profile-frame img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    filter: drop-shadow(5px 8px 8px #061a2b);
+
+    transition: transform 0.4s ease;
+}
+
+
+/* 03. PROFILE HOVER EFFECT */
+
+.denim-profile-frame:hover img {
+    transform: rotate(-4deg) scale(1.05);
+}
+
+
+/* 04. FLOATING ANIMATION */
+
+@keyframes denim-float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+}
+
+
+/* 05. SPARKLING ACCESSORIES */
+
+.denim-profile-frame .sparkle {
+    position: absolute;
+
+    color: #ffffff;
+    font-size: 25px;
+
+    text-shadow:
+        0 0 5px #ffffff,
+        0 0 10px #BFC8CD,
+        0 0 15px #B1CFE4;
+
+    pointer-events: none;
+
+    animation: denim-twinkle 2s ease-in-out infinite;
+}
+
+.denim-profile-frame .sparkle-one {
+    top: 12%;
+    right: 20%;
+}
+
+.denim-profile-frame .sparkle-two {
+    top: 48%;
+    left: 12%;
+
+    animation-delay: 0.7s;
+}
+
+.denim-profile-frame .sparkle-three {
+    bottom: 25%;
+    right: 10%;
+
+    animation-delay: 1.4s;
+}
+
+
+/* 06. TWINKLING ANIMATION */
+
+@keyframes denim-twinkle {
+
+    0%, 100% {
+        opacity: 0.2;
+        transform: scale(0.6);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+
+}
+
+
+/* 07. MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 700px) {
+
+    .denim-profile-frame {
+        max-width: 280px;
+    }
+
+    .biodata-page .biodata-table th {
+        width: 35%;
+        padding: 10px 8px 10px 0;
+    }
+
+    .biodata-page .biodata-table td {
+        padding: 10px 6px;
+    }
+
+}
+
+
+/* 08. REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .denim-profile-frame,
+    .denim-profile-frame .sparkle {
+        animation: none;
+    }
+
+    .denim-profile-frame img {
+        transition: none;
+    }
+
+    .denim-profile-frame:hover img {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================
+   END OF BIODATA LATEST UPDATES
+   ========================================= */
+/* PROFILE PHOTO INSIDE DENIM FRAME */
+
+.denim-profile-frame {
+    position: relative;
+    width: 100%;
+    max-width: 350px;
+    margin: 25px auto;
+}
+
+/* YOUR PERSONAL PHOTOGRAPH */
+
+.denim-profile-frame .personal-photo {
+    position: absolute;
+
+    top: 10%;
+    left: 22%;
+
+    width: 57%;
+    height: 38%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transform: rotate(-8deg);
+
+    z-index: 1;
+    filter: none;
+}
+
+/* DENIM POCKET OVERLAY */
+
+.denim-profile-frame .denim-overlay {
+    position: relative;
+
+    display: block;
+    width: 100%;
+    height: auto;
+
+    z-index: 2;
+
+    filter: drop-shadow(5px 8px 8px #061a2b);
+}
+
+/* SPARKLES ABOVE THE FRAME */
+
+.denim-profile-frame .sparkle {
+    z-index: 3;
+}
+
+/* KEEP BOTH IMAGES TOGETHER ON HOVER */
+
+.denim-profile-frame:hover .personal-photo {
+    transform: rotate(-8deg);
+}
+
+.denim-profile-frame:hover .denim-overlay {
+    transform: none;
+}
+
+.denim-profile-frame {
+    transition: scale 0.4s ease;
+}
+
+.denim-profile-frame:hover {
+    scale: 1.05;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .denim-profile-frame:hover {
+        scale: 1;
+    }
+}
+/* =========================================
+   BIODATA DENIM BACKGROUND
+   ========================================= */
+
+body.biodata-body {
+    background-color: #0A2845;
+
+    background-image:
+        linear-gradient(
+            rgba(10, 40, 69, 0.25),
+            rgba(10, 40, 69, 0.25)
+        ),
+        url("images/denim-texture.jpg");
+
+    background-size: auto, 500px 500px;
+    background-repeat: repeat;
+    background-attachment: fixed;
+}
+
+.biodata-page {
+    background-color: transparent;
+}
+/* =========================================
+   LEDLIGHT PNG TYPOGRAPHY
+   ========================================= */
+
+
+/* TOP PAGE TAGLINE */
+
+.tagline-image {
+    display: block;
+    width: 85%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto;
+
+    filter: drop-shadow(0 0 5px #BFC8CD);
+}
+
+
+/* TRAVEL AROUND THE WORLD QUOTE */
+
+.travel-quote-image {
+    display: block;
+    width: 90%;
+    max-width: 450px;
+    height: auto;
+    margin: 0 auto;
+
+    filter: drop-shadow(0 0 5px #BFC8CD);
+}
+
+
+/* SOFT GLOW ANIMATION */
+
+.tagline-image,
+.travel-quote-image {
+    animation: led-glow 3s ease-in-out infinite;
+}
+
+@keyframes led-glow {
+
+    0%, 100% {
+        filter: drop-shadow(0 0 2px #BFC8CD);
+    }
+
+    50% {
+        filter: drop-shadow(0 0 8px #B1CFE4);
+    }
+
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tagline-image,
+    .travel-quote-image {
+        animation: none;
+    }
+
+}
+
+/* =========================================
+   BIODATA PEARL LACE HEADINGS
+   ========================================= */
+
+
+/* GENERAL HEADING STYLE */
+
+.biodata-page .lace-heading {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 5px auto 15px;
+
+    filter: drop-shadow(0 2px 3px #0A2845);
+
+    transition: transform 0.3s ease;
+}
+
+
+/* 01. HEYYA LOVELIES */
+
+.biodata-page .heyya-heading {
+    max-width: 450px;
+}
+
+
+/* 02. MY FAVOURITE COLOURS */
+
+.biodata-page .colour-heading {
+    max-width: 280px;
+}
+
+
+/* 03. A LITTLE ABOUT ME */
+
+.biodata-page .about-heading {
+    max-width: 400px;
+}
+
+
+/* 04. FUN FACT ABOUT ME */
+
+.biodata-page .fun-heading {
+    max-width: 350px;
+}
+
+
+/* 05. MY FAVOURITE LITTLE THINGS */
+
+.biodata-page .favourites-heading {
+    max-width: 500px;
+}
+
+
+/* 06. NELLY'S PLAYLIST */
+
+.biodata-page .playlist-title {
+    max-width: 350px;
+}
+
+
+/* GENTLE HOVER ANIMATION */
+
+.biodata-page .lace-heading:hover {
+    transform: scale(1.05);
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .biodata-page .lace-heading {
+        width: 90%;
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .biodata-page .lace-heading {
+        transition: none;
+    }
+
+    .biodata-page .lace-heading:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================
+   END OF PEARL LACE HEADINGS
+   ========================================= */
+
+/* =========================================
+   NELLY'S PLAYLIST — THE RECORD ROOM
+   ========================================= */
+
+
+/* DENIM BACKGROUND */
+
+body.playlist-body {
+
+    background-color: #0A2845;
+
+    background-image:
+        linear-gradient(
+            rgba(10, 40, 69, 0.25),
+            rgba(10, 40, 69, 0.25)
+        ),
+        url("images/denim-texture.jpg");
+
+    background-size: auto, 500px 500px;
+    background-repeat: repeat;
+    background-attachment: fixed;
+
+    overflow-x: hidden;
+
+}
+
+
+/* MAIN PLAYLIST CONTAINER */
+
+.record-room {
+
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 0;
+    overflow: hidden;
+
+}
+
+
+/* PLAYLIST TITLE SECTION */
+
+.record-room-heading {
+
+    position: relative;
+    text-align: center;
+    padding: 35px 20px;
+    margin-bottom: 25px;
+
+}
+
+
+.record-room-title {
+
+    display: block;
+    width: 80%;
+    max-width: 550px;
+    height: auto;
+    margin: 0 auto;
+
+    filter: drop-shadow(0 0 8px #BFC8CD);
+
+}
+
+
+.record-subtitle {
+
+    color: #E2D8CB;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    letter-spacing: 2px;
+
+}
+
+
+.record-edition {
+
+    color: #B1CFE4;
+    font-family: monospace;
+    font-size: 12px;
+    letter-spacing: 4px;
+
+}
+
+
+/* CHROME ORBIT DECORATION */
+
+.record-orbit {
+
+    position: absolute;
+    top: 20px;
+    left: 5%;
+
+    width: 150px;
+    height: auto;
+
+    animation: recordFloat 6s ease-in-out infinite;
+
+    pointer-events: none;
+
+}
+
+
+/* CHROME BUTTERFLY */
+
+.record-butterfly {
+
+    position: absolute;
+    top: 15px;
+    right: 5%;
+
+    width: 130px;
+    height: auto;
+
+    animation: recordFloat 4s ease-in-out infinite;
+
+    pointer-events: none;
+
+}
+
+
+/* VINYL AND COLLECTION LAYOUT */
+
+.record-layout {
+
+    display: grid;
+    grid-template-columns: 45% 55%;
+    align-items: center;
+
+    min-height: 650px;
+    padding-right: 6%;
+
+}
+
+
+/* VINYL DISPLAY AREA */
+
+.vinyl-display {
+
+    position: relative;
+    min-height: 650px;
+
+}
+
+
+/* OVERSIZED SPINNING VINYL */
+
+.spinning-vinyl {
+
+    position: absolute;
+
+    width: 700px;
+    max-width: none;
+    height: auto;
+
+    top: 0;
+    right: 5%;
+
+    filter: drop-shadow(10px 12px 15px #00000080);
+
+    animation: recordSpin 18s linear infinite;
+
+    transform-origin: center;
+
+}
+
+
+@keyframes recordSpin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* CHROME STAR DECORATIONS */
+
+.record-star {
+
+    position: absolute;
+    height: auto;
+
+    z-index: 2;
+
+    pointer-events: none;
+
+}
+
+
+.star-large {
+
+    width: 150px;
+    top: 0;
+    right: 0;
+
+    animation: recordTwinkle 3s ease-in-out infinite;
+
+}
+
+
+.star-small {
+
+    width: 70px;
+    bottom: 100px;
+    left: 10%;
+
+    animation: recordTwinkle 2s ease-in-out infinite;
+
+}
+
+
+/* CHROME HEART */
+
+.record-heart {
+
+    position: absolute;
+
+    width: 140px;
+    height: auto;
+
+    right: 5%;
+    bottom: 0;
+
+    z-index: 2;
+
+    animation: recordPulse 4s ease-in-out infinite;
+
+    pointer-events: none;
+
+}
+
+
+/* RETRO RECORD COLLECTION WINDOW */
+
+.record-collection {
+
+    position: relative;
+
+    background-color: #E2D8CB;
+    color: #0A2845;
+
+    border: 4px ridge #BFC8CD;
+
+    box-shadow: 8px 8px 0 #061A2B;
+
+    z-index: 3;
+
+}
+
+
+/* WINDOW TITLE BAR */
+
+.record-window-bar {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: linear-gradient(
+        to right,
+        #0A2845,
+        #376484
+    );
+
+    color: #E2D8CB;
+
+    padding: 12px 15px;
+
+    font-family: monospace;
+    font-size: 13px;
+
+}
+
+
+/* WINDOW CONTENT */
+
+.record-collection-content {
+
+    padding: 30px;
+
+}
+
+
+.record-small-label {
+
+    color: #7F1A1B;
+    font-family: monospace;
+    font-size: 12px;
+    letter-spacing: 2px;
+
+}
+
+
+.record-collection-content h2 {
+
+    color: #7F1A1B;
+
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-style: italic;
+
+    margin: 10px 0 20px;
+
+}
+
+
+.record-introduction {
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* INDIVIDUAL ARTIST ROW */
+
+.record-artist {
+
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 17px 12px;
+
+    border-bottom: 1px dashed #376484;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+
+}
+
+
+.record-artist:hover {
+
+    background-color: #B1CFE4;
+
+    transform: translateX(5px);
+
+}
+
+
+.track-number {
+
+    color: #7F1A1B;
+    font-family: monospace;
+    font-size: 13px;
+
+}
+
+
+.artist-name {
+
+    font-size: 19px;
+    font-weight: bold;
+
+}
+
+
+.artist-heart {
+
+    margin-left: auto;
+
+    color: #7F1A1B;
+    font-size: 25px;
+
+}
+
+
+.record-artist:hover .artist-heart {
+
+    text-shadow: 0 0 8px #7F1A1B;
+
+}
+
+
+/* VINYL CONTROL BUTTON */
+
+.record-controls {
+
+    text-align: center;
+
+    margin-top: 30px;
+
+}
+
+
+#vinylButton {
+
+    background-color: #7F1A1B;
+    color: #E2D8CB;
+
+    border: 3px double #E2D8CB;
+
+    padding: 12px 25px;
+
+    font-family: monospace;
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+
+}
+
+
+#vinylButton:hover {
+
+    background-color: #0A2845;
+
+}
+
+
+#vinylStatus {
+
+    color: #376484;
+
+    font-family: monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+
+    margin-top: 15px;
+
+}
+
+
+/* MUSIC QUOTE SECTION */
+
+.record-ending {
+
+    position: relative;
+
+    text-align: center;
+
+    background-color: #7F1A1B;
+
+    color: #E2D8CB;
+
+    border: 3px dashed #E2D8CB;
+
+    margin: 70px auto 40px;
+
+    padding: 45px 100px;
+
+    width: 80%;
+
+}
+
+
+.record-ending h2 {
+
+    color: #E2D8CB;
+
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-style: italic;
+
+}
+
+
+.record-ending p {
+
+    line-height: 1.8;
+    font-size: 15px;
+
+}
+
+
+.record-ending span {
+
+    font-family: monospace;
+    font-size: 12px;
+    letter-spacing: 3px;
+
+}
+
+
+/* CHROME PLANET */
+
+.record-planet {
+
+    position: absolute;
+
+    width: 170px;
+    height: auto;
+
+    bottom: -30px;
+    right: -45px;
+
+    animation: recordFloat 6s ease-in-out infinite;
+
+    pointer-events: none;
+
+}
+
+
+/* ENDING CHROME STAR */
+
+.ending-star {
+
+    position: absolute;
+
+    width: 100px;
+    height: auto;
+
+    top: -35px;
+    left: -35px;
+
+    animation: recordTwinkle 3s ease-in-out infinite;
+
+    pointer-events: none;
+
+}
+
+
+/* PAGE NAVIGATION */
+
+.record-page-navigation {
+
+    display: flex;
+    justify-content: space-between;
+
+    width: 80%;
+    margin: 40px auto;
+
+    gap: 15px;
+
+}
+
+
+.record-page-navigation a {
+
+    background-color: #0A2845;
+    color: #E2D8CB;
+
+    border: 1px solid #BFC8CD;
+
+    padding: 12px 20px;
+
+    text-decoration: none;
+
+    font-family: monospace;
+
+    transition: background-color 0.3s ease;
+
+}
+
+
+.record-page-navigation a:hover {
+
+    background-color: #7F1A1B;
+
+}
+
+
+/* =========================================
+   CHROME ACCESSORY ANIMATIONS
+   ========================================= */
+
+
+@keyframes recordFloat {
+
+    0%, 100% {
+
+        transform: translateY(0) rotate(-3deg);
+
+    }
+
+    50% {
+
+        transform: translateY(-15px) rotate(5deg);
+
+    }
+
+}
+
+
+@keyframes recordTwinkle {
+
+    0%, 100% {
+
+        opacity: 1;
+        transform: scale(1);
+
+        filter: drop-shadow(0 0 3px #BFC8CD);
+
+    }
+
+    50% {
+
+        opacity: 0.65;
+        transform: scale(0.88);
+
+        filter: drop-shadow(0 0 12px #FFFFFF);
+
+    }
+
+}
+
+
+@keyframes recordPulse {
+
+    0%, 100% {
+
+        transform: scale(1);
+
+    }
+
+    50% {
+
+        transform: scale(1.08);
+
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+   ========================================= */
+
+
+@media (max-width: 800px) {
+
+    .record-layout {
+
+        grid-template-columns: 1fr;
+
+        padding: 0 20px;
+
+    }
+
+    .vinyl-display {
+
+        min-height: 400px;
+
+    }
+
+    .spinning-vinyl {
+
+        width: 430px;
+
+        right: auto;
+        left: -90px;
+
+    }
+
+    .record-orbit,
+    .record-butterfly {
+
+        width: 65px;
+
+    }
+
+    .star-large {
+
+        width: 100px;
+
+    }
+
+    .star-small {
+
+        width: 50px;
+
+    }
+
+    .record-heart {
+
+        width: 100px;
+
+    }
+
+    .record-collection-content {
+
+        padding: 20px;
+
+    }
+
+    .record-collection-content h2 {
+
+        font-size: 26px;
+
+    }
+
+    .record-ending {
+
+        width: 85%;
+
+        padding: 30px 25px;
+
+    }
+
+    .record-ending h2 {
+
+        font-size: 24px;
+
+    }
+
+    .record-planet {
+
+        width: 85px;
+
+        right: -15px;
+        bottom: -25px;
+
+    }
+
+    .ending-star {
+
+        width: 60px;
+
+        left: -15px;
+        top: -20px;
+
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .record-orbit,
+    .record-butterfly,
+    .record-star,
+    .record-heart,
+    .record-planet,
+    .ending-star {
+
+        animation: none;
+
+    }
+
+    .spinning-vinyl {
+
+        animation-play-state: paused;
+
+    }
+
+    .record-artist {
+
+        transition: none;
+
+    }
+
+}
+
+
+/* =========================================
+   END OF PLAYLIST CSS
+   ========================================= */
+/* =========================================
+   UNIVERSAL DENIM BACKGROUND — ALL PAGES
+   ========================================= */
+
+body,
+body.home-page,
+body.biodata-page,
+body.playlist-body,
+body.experience-page,
+body.education-page,
+body.family-page,
+body.gallery-page {
+
+    background-color: #0A2845;
+
+    background-image:
+        linear-gradient(
+            rgba(10, 40, 69, 0.35),
+            rgba(10, 40, 69, 0.35)
+        ),
+        url("images/denim-texture.jpg");
+
+    background-size: auto, 500px 500px;
+    background-repeat: repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+/* =========================================
+   UNIVERSAL TAGLINE — ALL PAGES
+   ========================================= */
+
+header .tagline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto 25px;
+    padding: 0;
+}
+
+header .tagline-image {
+    display: block;
+    width: 80%;
+    max-width: 450px;
+    height: auto;
+    margin: 0 auto;
+
+    filter: drop-shadow(0 0 5px #BFC8CD);
+}
+
+/* =========================================
+   HOMEPAGE — NELLY'S CYBER WORLD
+   ========================================= */
+
+.cyber-home {
+    --cherry: #7F1A1B;
+    --cream: #E2D8CB;
+    --sky: #B1CFE4;
+    --jeans: #376484;
+    --navy: #0A2845;
+    --silver: #BFC8CD;
+
+    width: 94%;
+    max-width: 1300px;
+    margin: 30px auto;
+    color: var(--cream);
+}
+
+.cyber-home * {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN CYBER DESKTOP
+   ========================================= */
+
+.cyber-desktop {
+    position: relative;
+    min-height: 780px;
+    isolation: isolate;
+    overflow: hidden;
+
+    background-image:
+        linear-gradient(
+            rgba(177, 207, 228, 0.10) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(177, 207, 228, 0.10) 1px,
+            transparent 1px
+        ),
+        radial-gradient(
+            ellipse at center,
+            rgba(55, 100, 132, 0.65),
+            rgba(10, 40, 69, 0.25)
+        );
+
+    background-size:
+        35px 35px,
+        35px 35px,
+        100% 100%;
+
+    border: 2px solid var(--silver);
+    box-shadow:
+        0 0 20px rgba(0, 0, 0, 0.4),
+        inset 0 0 60px rgba(10, 40, 69, 0.5);
+}
+
+
+/* EDITION LABEL */
+
+.cyber-edition {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    letter-spacing: 3px;
+    line-height: 1.7;
+    text-align: right;
+    color: var(--cream);
+}
+
+
+/* =========================================
+   CENTRAL STAR PORTRAIT
+   ========================================= */
+
+.cyber-star-portrait {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 78%;
+    max-width: 900px;
+    aspect-ratio: 3 / 2;
+
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+
+/* STAR PHOTO PLACEHOLDER */
+
+.cyber-main-photo {
+    position: absolute;
+    inset: 0;
+
+    background-color: var(--jeans);
+
+    background-image:
+        radial-gradient(
+            ellipse at center,
+            var(--sky),
+            var(--jeans)
+        );
+
+    background-size: cover;
+    background-position: center;
+
+    clip-path: polygon(
+        50.6% 9%,
+        59% 35%,
+        79% 39%,
+        66% 60%,
+        72% 94%,
+        50% 77%,
+        28% 94%,
+        34% 59%,
+        21% 39%,
+        42% 35%
+    );
+
+    z-index: 1;
+}
+
+.cyber-photo-placeholder {
+    position: absolute;
+    top: 48%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    font-size: clamp(12px, 2vw, 23px);
+    letter-spacing: 2px;
+    color: white;
+}
+
+.cyber-photo-placeholder small {
+    display: block;
+    margin-top: 10px;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+
+/* STAR FRAME + SILVER NELLY LETTERING */
+
+.cyber-star-frame {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+    z-index: 2;
+    pointer-events: none;
+
+    filter: drop-shadow(
+        0 12px 15px rgba(0, 0, 0, 0.45)
+    );
+}
+
+
+/* =========================================
+   FLOATING CHROME DECORATIONS
+   ========================================= */
+
+.cyber-pixels {
+    position: absolute;
+    width: 95%;
+    top: 16%;
+    left: 2.5%;
+
+    opacity: 0.75;
+    z-index: 1;
+    pointer-events: none;
+
+    animation: cyber-pixel-glow 5s ease-in-out infinite;
+}
+
+.cyber-chrome-star {
+    position: absolute;
+    width: 125px;
+    top: 5%;
+    left: 43%;
+    z-index: 6;
+
+    pointer-events: none;
+    animation: cyber-float 4s ease-in-out infinite;
+}
+
+.cyber-chrome-heart {
+    position: absolute;
+    width: 150px;
+    right: 7%;
+    bottom: 26%;
+    z-index: 6;
+
+    pointer-events: none;
+    animation: cyber-float 5s ease-in-out infinite;
+}
+
+.cyber-chrome-butterfly {
+    position: absolute;
+    width: 140px;
+    left: 8%;
+    top: 43%;
+    z-index: 6;
+
+    pointer-events: none;
+    animation: cyber-float 4.5s ease-in-out infinite;
+}
+
+
+/* =========================================
+   RETRO WINDOWS — UNIVERSAL STYLE
+   ========================================= */
+
+.cyber-window {
+    position: absolute;
+
+    background: var(--cream);
+    color: var(--navy);
+
+    border: 4px ridge var(--silver);
+
+    box-shadow:
+        7px 8px 0 rgba(0, 0, 0, 0.25),
+        0 10px 25px rgba(0, 0, 0, 0.2);
+
+    z-index: 5;
+    transition: transform 0.3s ease;
+}
+
+.cyber-titlebar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+
+    background: linear-gradient(
+        90deg,
+        var(--navy),
+        var(--jeans)
+    );
+
+    color: white;
+    padding: 9px 10px;
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.cyber-titlebar span:last-child {
+    white-space: nowrap;
+}
+
+.cyber-window-content {
+    padding: 18px;
+    text-align: left;
+}
+
+.cyber-window-content p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 12px 0;
+    color: var(--navy);
+}
+
+
+/* =========================================
+   WELCOME WINDOW — UPPER LEFT
+   ========================================= */
+
+.cyber-welcome {
+    width: 32%;
+    max-width: 370px;
+    top: 8%;
+    left: 2.5%;
+
+    transform: rotate(-4deg);
+}
+
+.cyber-welcome:hover {
+    transform: rotate(0deg);
+    z-index: 10;
+}
+
+.cyber-welcome h2 {
+    margin: 0;
+    padding: 0;
+}
+
+.cyber-welcome-heading {
+    display: block;
+    width: 115%;
+    max-width: none;
+    height: auto;
+    margin: -5px 0 5px -7.5%;
+}
+
+.cyber-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+
+/* RETRO BUTTONS */
+
+.cyber-home button,
+.cyber-button {
+    display: inline-block;
+    background: var(--cream);
+    color: var(--navy);
+
+    border: 3px outset var(--silver);
+    border-radius: 0;
+
+    padding: 8px 15px;
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    font-weight: bold;
+
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+
+    transition: background 0.2s;
+}
+
+.cyber-home button:hover,
+.cyber-button:hover {
+    background: var(--sky);
+    color: var(--navy);
+}
+
+.cyber-home button:active,
+.cyber-button:active {
+    border-style: inset;
+}
+
+#welcome-message {
+    color: var(--cherry);
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   MINI PLAYLIST WINDOW — UPPER RIGHT
+   ========================================= */
+
+.cyber-music {
+    width: 29%;
+    max-width: 340px;
+
+    top: 19%;
+    right: 2.5%;
+
+    transform: rotate(5deg);
+}
+
+.cyber-music:hover {
+    transform: rotate(0deg);
+    z-index: 10;
+}
+
+.cyber-music-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 18px 12px;
+}
+
+.cyber-mini-vinyl {
+    width: 38%;
+    max-width: 120px;
+    height: auto;
+    flex-shrink: 0;
+
+    animation: cyber-vinyl-spin 12s linear infinite;
+}
+
+.cyber-music-content h3 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: var(--cherry);
+    margin: 0 0 10px;
+}
+
+.cyber-music-content p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--navy);
+}
+
+.cyber-music-content .cyber-button {
+    font-size: 10px;
+    padding: 7px;
+}
+
+
+/* =========================================
+   SECOND PHOTO — LOWER LEFT
+   ========================================= */
+
+.cyber-memory {
+    width: 23%;
+    max-width: 270px;
+
+    bottom: 6%;
+    left: 5%;
+
+    transform: rotate(-7deg);
+}
+
+.cyber-memory:hover {
+    transform: rotate(0deg);
+    z-index: 10;
+}
+
+.cyber-second-photo {
+    aspect-ratio: 4 / 3;
+    margin: 9px;
+
+    background-image:
+        linear-gradient(
+            135deg,
+            var(--sky),
+            var(--jeans)
+        );
+
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.cyber-second-photo small {
+    font-size: 11px;
+    font-weight: normal;
+}
+
+.cyber-memory-caption {
+    color: var(--cherry);
+    font-family: Georgia, serif;
+    font-style: italic;
+    text-align: center;
+    font-size: 14px;
+    margin: 10px;
+}
+
+
+/* =========================================
+   DIARY NOTE — LOWER RIGHT
+   ========================================= */
+
+.cyber-diary-note {
+    position: absolute;
+
+    width: 23%;
+    max-width: 250px;
+    bottom: 7%;
+    right: 4%;
+
+    background: var(--cream);
+    color: var(--cherry);
+
+    padding: 20px;
+    text-align: center;
+
+    border: 2px dashed var(--cherry);
+    outline: 5px solid var(--cream);
+
+    box-shadow: 7px 9px 12px rgba(0, 0, 0, 0.3);
+
+    transform: rotate(7deg);
+    z-index: 5;
+}
+
+.cyber-diary-note span {
+    font-size: 30px;
+}
+
+.cyber-diary-note p {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.6;
+    margin: 5px 0 15px;
+    color: var(--cherry);
+}
+
+.cyber-diary-note small {
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+}
+
+
+/* SYSTEM STATUS */
+
+.cyber-online {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    color: var(--cream);
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+
+    z-index: 7;
+}
+
+.cyber-online span {
+    color: var(--sky);
+    animation: cyber-pixel-glow 2s infinite;
+}
+
+
+/* =========================================
+   SCROLLING CHERRY RIBBON
+   ========================================= */
+
+.cyber-marquee {
+    overflow: hidden;
+
+    margin-top: 25px;
+    padding: 13px 0;
+
+    background: var(--cherry);
+    color: var(--cream);
+
+    border-top: 2px dashed var(--cream);
+    border-bottom: 2px dashed var(--cream);
+}
+
+.cyber-marquee-track {
+    display: flex;
+    width: max-content;
+
+    animation: cyber-scroll 30s linear infinite;
+}
+
+.cyber-marquee-track span {
+    padding-right: 45px;
+    white-space: nowrap;
+
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+
+/* =========================================
+   DESKTOP SHORTCUTS
+   ========================================= */
+
+.cyber-shortcuts {
+    padding: 35px 15px;
+    text-align: center;
+    scroll-margin-top: 25px;
+}
+
+.cyber-shortcuts h2 {
+    color: var(--cream);
+    font-family: "Courier New", monospace;
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin: 0 0 30px;
+}
+
+.cyber-shortcut-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+}
+
+.cyber-shortcut-grid a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--cream);
+    text-decoration: none;
+    padding: 15px 5px;
+
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+
+    border: 1px solid transparent;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.cyber-shortcut-icon {
+    display: block;
+    font-size: 48px;
+    line-height: 1.2;
+
+    filter: drop-shadow(
+        3px 5px 3px rgba(0, 0, 0, 0.5)
+    );
+}
+
+.cyber-shortcut-grid a:hover {
+    transform: translateY(-8px);
+
+    background: rgba(177, 207, 228, 0.15);
+    border: 1px dashed var(--sky);
+}
+
+
+/* =========================================
+   RETRO WINDOWS TASKBAR
+   ========================================= */
+
+.cyber-taskbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background: var(--silver);
+    color: var(--navy);
+
+    border: 4px outset var(--cream);
+    padding: 7px;
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+}
+
+.cyber-start {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.cyber-start summary {
+    list-style: none;
+    cursor: pointer;
+
+    background: var(--cherry);
+    color: var(--cream);
+
+    padding: 10px 20px;
+    border: 3px outset var(--silver);
+
+    font-weight: bold;
+}
+
+.cyber-start summary::-webkit-details-marker {
+    display: none;
+}
+
+.cyber-start-menu {
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 0;
+
+    width: 210px;
+    background: var(--cream);
+
+    border: 3px ridge var(--silver);
+    box-shadow: 5px 5px 10px #0005;
+
+    z-index: 20;
+}
+
+.cyber-start-menu strong {
+    display: block;
+    background: var(--navy);
+    color: var(--cream);
+    padding: 12px;
+}
+
+.cyber-start-menu a {
+    display: block;
+    padding: 12px;
+    color: var(--navy);
+    text-decoration: none;
+}
+
+.cyber-start-menu a:hover {
+    background: var(--cherry);
+    color: var(--cream);
+}
+
+.cyber-active-tab {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+
+    border: 3px inset var(--cream);
+    font-weight: bold;
+}
+
+
+/* =========================================
+   ANIMATIONS
+   ========================================= */
+
+@keyframes cyber-float {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(5deg);
+    }
+}
+
+@keyframes cyber-pixel-glow {
+    0%, 100% {
+        opacity: 0.9;
+    }
+
+    50% {
+        opacity: 0.35;
+    }
+}
+
+@keyframes cyber-vinyl-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes cyber-scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+/* PAUSE ANIMATION BUTTON */
+
+.cyber-paused *,
+.cyber-paused *::before,
+.cyber-paused *::after {
+    animation-play-state: paused !important;
+}
+
+.cyber-home a:focus-visible,
+.cyber-home button:focus-visible,
+.cyber-home summary:focus-visible {
+    outline: 3px solid var(--sky);
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+   ========================================= */
+
+@media screen and (max-width: 1000px) {
+
+    .cyber-desktop {
+        min-height: 700px;
+    }
+
+    .cyber-star-portrait {
+        width: 90%;
+    }
+
+    .cyber-welcome {
+        width: 35%;
+    }
+
+    .cyber-music {
+        width: 30%;
+    }
+
+    .cyber-music-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cyber-window-content p {
+        font-size: 12px;
+    }
+
+    .cyber-chrome-star {
+        width: 90px;
+    }
+
+    .cyber-chrome-heart,
+    .cyber-chrome-butterfly {
+        width: 100px;
+    }
+
+    .cyber-diary-note p {
+        font-size: 15px;
+    }
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+   ========================================= */
+
+@media screen and (max-width: 650px) {
+
+    .cyber-home {
+        width: 94%;
+        margin: 15px auto;
+    }
+
+    .cyber-desktop {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+
+        min-height: auto;
+        padding: 45px 15px 25px;
+    }
+
+    .cyber-edition {
+        top: 10px;
+        right: 10px;
+        font-size: 9px;
+    }
+
+    .cyber-star-portrait {
+        position: relative;
+        top: auto;
+        left: auto;
+
+        transform: none;
+
+        width: 115%;
+        flex-shrink: 0;
+        order: 1;
+    }
+
+    .cyber-window {
+        position: relative;
+        top: auto;
+        bottom: auto;
+        left: auto;
+        right: auto;
+
+        max-width: none;
+    }
+
+    .cyber-welcome {
+        width: 92%;
+        order: 2;
+        transform: rotate(-2deg);
+    }
+
+    .cyber-music {
+        width: 85%;
+        order: 3;
+        transform: rotate(2deg);
+    }
+
+    .cyber-music-content {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .cyber-memory {
+        width: 70%;
+        order: 4;
+        transform: rotate(-3deg);
+    }
+
+    .cyber-diary-note {
+        position: relative;
+        bottom: auto;
+        right: auto;
+
+        width: 75%;
+        order: 5;
+
+        transform: rotate(3deg);
+    }
+
+    .cyber-online {
+        position: relative;
+        bottom: auto;
+        left: auto;
+
+        transform: none;
+        order: 6;
+    }
+
+    .cyber-chrome-star {
+        width: 60px;
+        top: 30px;
+        left: 10%;
+    }
+
+    .cyber-chrome-heart {
+        width: 65px;
+        top: 150px;
+        right: 2%;
+        bottom: auto;
+    }
+
+    .cyber-chrome-butterfly {
+        width: 65px;
+        top: 200px;
+        left: 2%;
+    }
+
+    .cyber-pixels {
+        top: 80px;
+    }
+
+    .cyber-shortcut-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .cyber-shortcut-icon {
+        font-size: 35px;
+    }
+
+    .cyber-taskbar {
+        flex-wrap: wrap;
+        gap: 6px;
+        font-size: 10px;
+    }
+
+    .cyber-start summary {
+        padding: 8px;
+    }
+
+    .cyber-shortcuts h2 {
+        font-size: 16px;
+    }
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cyber-home *,
+    .cyber-home *::before,
+    .cyber-home *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+/* LIVE DAY AND DATE - ALL PAGES */
+
+header {
+    position: relative;
+}
+
+.home-live-date {
+    position: absolute;
+    top: 45px;
+    left: 25px;
+    z-index: 10;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    padding: 12px 18px;
+
+    background: rgba(10, 40, 69, 0.85);
+    border: 2px ridge #BFC8CD;
+    border-radius: 5px;
+
+    box-shadow: 0 0 10px rgba(177, 207, 228, 0.3);
+
+    font-family: "Courier New", monospace;
+    text-align: left;
+}
+
+.home-live-date .date-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #B1CFE4;
+}
+
+#live-day {
+    font-size: 22px;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-shadow: 0 0 6px #B1CFE4;
+}
+
+#live-date {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #E2D8CB;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+    .home-live-date {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: fit-content;
+        margin: 15px auto;
+    }
+}
+/* SMALLER LIVE DATE BOX */
+
+.home-live-date {
+    top: 35px;
+    left: 15px;
+    padding: 6px 10px;
+    gap: 2px;
+    width: fit-content;
+}
+
+.home-live-date .date-label {
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+#live-day {
+    font-size: 14px;
+}
+
+#live-date {
+    font-size: 9px;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 700px) {
+    .home-live-date {
+        top: auto;
+        left: auto;
+    }
+}
+/* =========================================
+   FLOATING BACK TO TOP BUTTON
+   ALL WEBSITE PAGES
+   ========================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.floating-back-top {
+
+    position: fixed;
+
+    bottom: 25px;
+    right: 25px;
+
+    padding: 12px 18px;
+
+    background: #7F1A1B;
+    color: #FFFFFF;
+
+    border: 3px ridge #BFC8CD;
+
+    box-shadow: 4px 4px 0 #0A2845;
+
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    z-index: 999;
+
+    transition: 0.3s ease;
+
+}
+
+
+/* HOVER EFFECT */
+
+.floating-back-top:hover {
+
+    background: #376484;
+    color: #E2D8CB;
+
+    transform: translateY(-5px);
+
+    box-shadow: 4px 6px 0 #0A2845;
+
+}
+
+
+/* CLICK EFFECT */
+
+.floating-back-top:active {
+
+    border-style: inset;
+
+    transform: translateY(0);
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .floating-back-top {
+
+        bottom: 15px;
+        right: 15px;
+
+        padding: 8px 12px;
+
+        font-size: 11px;
+
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .floating-back-top {
+        transition: none;
+    }
+
+}
+/* BIODATA NUMBERED LIST */
+
+.biodata-page .biodata-numbered-list {
+
+    list-style-type: decimal;
+
+    padding-left: 30px;
+    margin: 15px 0;
+
+    text-align: left;
+
+    color: #0A2845;
+
+    font-size: 15px;
+    line-height: 1.8;
+
+}
+
+.biodata-numbered-list li {
+
+    padding-left: 8px;
+    margin-bottom: 10px;
+
+}
+
+.biodata-numbered-list li::marker {
+
+    color: #7F1A1B;
+
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+.biodata-numbered-list li:hover {
+
+    color: #7F1A1B;
+
+}
+/* =========================================
+   BIODATA INSTAGRAM CONTAINER
+   ========================================= */
+
+.biodata-page .bio-ig-card {
+    width: 100%;
+    min-width: 0;
+    background: #E2D8CB;
+    border: 3px ridge #BFC8CD;
+    box-shadow: 5px 5px 10px #061a2b;
+    overflow: hidden;
+}
+
+/* RETRO WINDOW BAR */
+
+.biodata-page .bio-ig-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #7F1A1B;
+    color: #FFFFFF;
+
+    padding: 8px 10px;
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+}
+
+/* INSTAGRAM CONTENT */
+
+.biodata-page .bio-ig-content {
+    padding: 20px 10px;
+    text-align: center;
+}
+
+.biodata-page .bio-ig-content h3 {
+    color: #7F1A1B;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 22px;
+    margin: 0 0 10px;
+}
+
+.biodata-page .bio-ig-content p {
+    color: #376484;
+    font-size: 12px;
+}
+
+/* INSTAGRAM BUTTON */
+
+.biodata-page .bio-ig-button {
+    display: inline-block;
+
+    max-width: 100%;
+    margin-top: 10px;
+    padding: 10px 12px;
+
+    background: #7F1A1B;
+    color: #FFFFFF;
+
+    border: 3px outset #BFC8CD;
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.biodata-page .bio-ig-button:hover {
+    background: #376484;
+    color: #E2D8CB;
+    transform: translateY(-3px);
+}
+/* =========================================
+   DUAL LANGUAGE SWITCHER
+   ========================================= */
+
+.language-switcher {
+
+    position: absolute;
+
+    top: 35px;
+    right: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 5px;
+    padding: 8px;
+
+    background: #0A2845;
+
+    border: 3px ridge #BFC8CD;
+
+    box-shadow: 3px 3px 0 #7F1A1B;
+
+    z-index: 20;
+}
+
+.language-label {
+
+    color: #E2D8CB;
+
+    font-family: "Courier New", monospace;
+    font-size: 9px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+.language-options {
+
+    display: flex;
+    gap: 4px;
+}
+
+.language-btn {
+
+    padding: 6px 12px;
+
+    background: #E2D8CB;
+    color: #0A2845;
+
+    border: 2px outset #BFC8CD;
+
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.language-btn:hover {
+
+    background: #B1CFE4;
+}
+
+.language-btn.language-active {
+
+    background: #7F1A1B;
+    color: #FFFFFF;
+
+    border: 2px inset #BFC8CD;
+}
+
+.language-btn:focus-visible {
+
+    outline: 2px solid #FFFFFF;
+    outline-offset: 2px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .language-switcher {
+
+        position: relative;
+
+        top: auto;
+        right: auto;
+
+        width: fit-content;
+
+        margin: 10px auto;
+    }
+}
+/* =========================================
+   MALAY LANGUAGE SUBTITLES
+   ========================================= */
+
+.malay-subtitle {
+
+    display: none;
+
+    margin: 5px auto;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: bold;
+    font-style: italic;
+
+    text-align: center;
+
+    color: #7F1A1B;
+}
+
+/* SHOW SUBTITLES IN MALAY MODE */
+
+html[lang="ms"] .malay-subtitle {
+
+    display: block;
+}
+
+/* HEADER MALAY SUBTITLE */
+
+header .malay-subtitle {
+
+    color: #E2D8CB;
+
+    font-size: 15px;
+}
+/* =========================================
+   BIODATA MALAY SUBTITLES
+   ========================================= */
+
+.biodata-page .malay-subtitle {
+
+    color: #7F1A1B;
+
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: bold;
+    font-style: italic;
+
+    text-align: center;
+
+    margin: 8px auto 12px;
+
+    line-height: 1.5;
+}
+
+/* FAVOURITE COLOURS SUBTITLE */
+
+.colour-card .malay-subtitle {
+
+    font-size: 13px;
+}
+
+/* FAVOURITE THINGS SUBTITLE */
+
+.favourites-section .malay-subtitle {
+
+    font-size: 18px;
+}
+
+/* TRAVEL QUOTE SUBTITLE */
+
+.personal-quote .malay-subtitle {
+
+    font-size: 18px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .biodata-page .malay-subtitle {
+
+        font-size: 13px;
+    }
+
+    .favourites-section .malay-subtitle,
+    .personal-quote .malay-subtitle {
+
+        font-size: 15px;
+    }
+}
+
+/* =========================================
+   PLAYLIST - MUSIC PLAYER
+   ========================================= */
+
+.record-music-player {
+
+    width: 85%;
+    max-width: 650px;
+
+    margin: 45px auto;
+
+    background: #E2D8CB;
+
+    border: 4px ridge #BFC8CD;
+
+    box-shadow: 6px 6px 0 #0A2845;
+
+    overflow: hidden;
+}
+
+
+.record-player-content {
+
+    padding: 25px;
+
+    text-align: center;
+
+    background-color: #E2D8CB;
+
+    background-image:
+        radial-gradient(
+            rgba(55, 100, 132, 0.12) 1px,
+            transparent 1px
+        );
+
+    background-size: 10px 10px;
+}
+
+
+.record-player-content h2 {
+
+    font-family: Georgia, serif;
+
+    font-size: 32px;
+
+    font-style: italic;
+
+    color: #7F1A1B;
+
+    margin: 12px 0 25px;
+}
+
+
+.record-song-details {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin: 20px auto 30px;
+}
+
+
+/* MINI VINYL */
+
+.record-player-vinyl {
+
+    width: 140px;
+
+    height: auto;
+
+    animation: musicVinylSpin 8s linear infinite;
+
+    animation-play-state: paused;
+
+    filter: drop-shadow(
+        4px 5px 4px rgba(10, 40, 69, 0.35)
+    );
+}
+
+
+@keyframes musicVinylSpin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* SONG INFORMATION */
+
+.record-song-information {
+
+    text-align: left;
+
+    min-width: 0;
+}
+
+
+.record-now-playing {
+
+    font-family: "Courier New", monospace;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    color: #7F1A1B;
+}
+
+
+.record-song-information h3 {
+
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+
+    color: #0A2845;
+
+    margin: 10px 0;
+
+    overflow-wrap: break-word;
+}
+
+
+.record-song-information p {
+
+    font-size: 16px;
+
+    color: #376484;
+
+    margin: 5px 0 12px;
+}
+
+
+.record-song-information small {
+
+    color: #7F1A1B;
+
+    font-style: italic;
+
+    font-size: 12px;
+}
+
+
+/* AUDIO CONTROLS */
+
+#musicPlayer {
+
+    display: block;
+
+    width: 100%;
+
+    max-width: 500px;
+
+    margin: 20px auto;
+}
+
+
+#musicStatus {
+
+    font-family: "Courier New", monospace;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    color: #7F1A1B;
+
+    letter-spacing: 1px;
+
+    margin: 20px auto;
+}
+
+
+/* PLAYER FOOTER */
+
+.record-player-bottom {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    background: #BFC8CD;
+
+    border: 2px inset #FFFFFF;
+
+    padding: 10px;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    color: #0A2845;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .record-music-player {
+
+        width: 92%;
+    }
+
+    .record-player-content {
+
+        padding: 18px;
+    }
+
+    .record-song-details {
+
+        gap: 15px;
+    }
+
+    .record-player-vinyl {
+
+        width: 95px;
+    }
+
+    .record-song-information h3 {
+
+        font-size: 20px;
+    }
+
+    .record-player-content h2 {
+
+        font-size: 26px;
+    }
+
+    .record-player-bottom {
+
+        font-size: 9px;
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .record-player-vinyl {
+
+        animation: none;
+    }
+
+}
+/* ATEEZ SONG COLLECTION */
+
+.record-song-card {
+
+    background: #F8F3EA;
+
+    padding: 15px;
+
+    margin: 25px auto;
+
+    border: 2px dashed #376484;
+
+    box-shadow: 4px 4px 0 #BFC8CD;
+
+}
+
+.record-song-card .record-track-info {
+
+    background: transparent;
+
+    border: none;
+
+    margin-bottom: 10px;
+
+    padding: 5px;
+
+}
+
+.record-song-card:hover {
+
+    border-color: #7F1A1B;
+
+}
+
+@media (max-width: 600px) {
+
+    .record-song-card {
+
+        padding: 10px;
+
+    }
+
+}
+
+/* =========================================
+   PLAYLIST - EXPANDABLE ARTIST FOLDERS
+   ========================================= */
+
+.record-artist-folder {
+
+    margin: 10px 0;
+
+    border: 1px solid #376484;
+
+    background: #F8F3EA;
+
+}
+
+
+.record-artist-folder summary {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    cursor: pointer;
+
+    list-style: none;
+
+    margin: 0;
+
+    transition: 0.3s ease;
+
+}
+
+
+.record-artist-folder summary::-webkit-details-marker {
+
+    display: none;
+
+}
+
+
+.record-artist-folder summary:hover {
+
+    background: #B1CFE4;
+
+}
+
+
+.record-artist-folder summary:focus-visible {
+
+    outline: 2px solid #7F1A1B;
+
+}
+
+
+.record-artist-folder[open] summary {
+
+    background: #B1CFE4;
+
+}
+
+
+.record-artist-folder .artist-name {
+
+    flex: 1;
+
+}
+
+
+.artist-arrow {
+
+    color: #7F1A1B;
+
+    font-size: 20px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.record-artist-folder[open] .artist-arrow {
+
+    transform: rotate(180deg);
+
+}
+
+
+/* SONG LIST */
+
+.record-song-list {
+
+    padding: 12px;
+
+    background: #F8F3EA;
+
+    border-top: 1px dashed #376484;
+
+    animation: recordFolderOpen 0.3s ease;
+
+}
+
+
+@keyframes recordFolderOpen {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(-8px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+.record-song-list p {
+
+    text-align: center;
+
+    color: #376484;
+
+    font-size: 13px;
+
+    font-style: italic;
+
+}
+
+
+/* CLICKABLE SONGS */
+
+.record-song {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin: 8px 0;
+
+    background: #E2D8CB;
+
+    border: 1px solid #BFC8CD;
+
+    color: #0A2845;
+
+    font-family: Georgia, serif;
+
+    font-size: 15px;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+}
+
+
+.record-song span:first-child {
+
+    color: #7F1A1B;
+
+}
+
+
+.record-song small {
+
+    margin-left: auto;
+
+    font-family: "Courier New", monospace;
+
+    color: #7F1A1B;
+
+}
+
+
+.record-song:hover {
+
+    background: #B1CFE4;
+
+}
+
+
+.record-song.song-active {
+
+    background: #7F1A1B;
+
+    color: #FFFFFF;
+
+}
+
+
+.record-song.song-active span,
+
+.record-song.song-active small {
+
+    color: #FFFFFF;
+
+}
+
+
+/* =========================================
+   MINI MUSIC PLAYER
+   ========================================= */
+
+.record-mini-player {
+
+    background: #0A2845;
+
+    border: 3px ridge #BFC8CD;
+
+    padding: 18px;
+
+    margin: 25px 0;
+
+    box-shadow: 4px 4px 0 #376484;
+
+}
+
+
+.record-player-label {
+
+    color: #BFC8CD;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    text-align: center;
+
+}
+
+
+.record-current-song {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin: 20px 0;
+
+}
+
+
+.record-mini-vinyl {
+
+    width: 85px;
+
+    height: auto;
+
+    flex-shrink: 0;
+
+    animation: miniRecordSpin 8s linear infinite;
+
+    animation-play-state: paused;
+
+}
+
+
+@keyframes miniRecordSpin {
+
+    from {
+
+        transform: rotate(0deg);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+
+.record-current-info {
+
+    min-width: 0;
+
+    text-align: left;
+
+}
+
+
+.record-current-info h3 {
+
+    color: #E2D8CB;
+
+    font-family: Georgia, serif;
+
+    font-size: 23px;
+
+    margin: 5px 0;
+
+    overflow-wrap: break-word;
+
+}
+
+
+.record-current-info p {
+
+    color: #B1CFE4;
+
+    font-size: 13px;
+
+}
+
+
+.record-mini-player audio {
+
+    display: block;
+
+    width: 100%;
+
+    height: 45px;
+
+    margin: 15px auto;
+
+}
+
+
+#musicStatus {
+
+    color: #E2D8CB;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 10px;
+
+    text-align: center;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .record-song {
+
+        font-size: 13px;
+
+        padding: 10px;
+
+    }
+
+    .record-mini-player {
+
+        padding: 12px;
+
+    }
+
+    .record-mini-vinyl {
+
+        width: 65px;
+
+    }
+
+    .record-current-info h3 {
+
+        font-size: 18px;
+
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .record-mini-vinyl,
+
+    .record-song-list {
+
+        animation: none;
+
+    }
+
+    .record-song,
+
+    .artist-arrow {
+
+        transition: none;
+
+    }
+
+}
+.record-folder-instruction {
+
+    font-family: "Courier New", monospace;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    color: #7F1A1B;
+
+    text-align: center;
+
+    line-height: 1.6;
+
+    margin: 15px auto 20px;
+
+/* LARGE VINYL ROTATION */
+
+.playlist-body .spinning-vinyl {
+    animation: largeVinylSpin 12s linear infinite;
+    animation-play-state: running;
+}
+
+@keyframes largeVinylSpin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce){}
+    .playlist-body .spinning-vinyl {
+        animation: none;
+    }}
+
+/* =================================
+   BIODATA — MY BUCKET LIST
+================================= */
+
+.biodata-page .bio-bucket-list {
+    width: 85%;
+    max-width: 650px;
+    margin: 40px auto;
+    background: #E2D8CB;
+    border: 4px ridge #BFC8CD;
+    box-shadow: 6px 6px 0 #376484;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+
+/* RETRO WINDOW HEADER */
+
+.biodata-page .bucket-window-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0A2845;
+    color: #FFFFFF;
+    padding: 10px 12px;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* BUCKET LIST CONTENT */
+
+.biodata-page .bucket-content {
+    background: #F8F3EA;
+    padding: 30px;
+    border: 1px solid #376484;
+    text-align: center;
+}
+
+.biodata-page .bucket-label {
+    color: #376484;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.biodata-page .bucket-content h2 {
+    color: #7F1A1B;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-style: italic;
+    margin: 15px 0 8px;
+}
+
+.biodata-page .bucket-subtitle {
+    color: #376484;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 14px;
+}
+
+
+/* UNORDERED LIST */
+
+.biodata-page .bucket-dreams {
+    list-style-type: "♡  ";
+    padding: 20px 15px 20px 35px;
+    margin: 25px 0;
+    border-top: 1px dashed #376484;
+    border-bottom: 1px dashed #376484;
+    text-align: left;
+}
+
+.biodata-page .bucket-dreams li {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #0A2845;
+    line-height: 1.8;
+    padding: 7px 0;
+    transition: color 0.3s ease;
+}
+
+.biodata-page .bucket-dreams li::marker {
+    color: #7F1A1B;
+    font-weight: bold;
+}
+
+.biodata-page .bucket-dreams li:hover {
+    color: #7F1A1B;
+}
+
+
+/* ENDING QUOTE */
+
+.biodata-page .bucket-ending {
+    color: #7F1A1B;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 15px;
+    margin: 15px 0 5px;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .biodata-page .bio-bucket-list {
+        width: 92%;
+    }
+
+    .biodata-page .bucket-content {
+        padding: 20px 15px;
+    }
+
+    .biodata-page .bucket-content h2 {
+        font-size: 25px;
+    }
+
+    .biodata-page .bucket-dreams li {
+        font-size: 14px;
+    }
+
+}
+
+/* =====================================
+   HOMEPAGE SEARCH AND SITE DIRECTORY
+===================================== */
+
+.home-extra-section {
+    width: 92%;
+    max-width: 1000px;
+    margin: 40px auto;
+    font-family: Georgia, serif;
+}
+
+.home-extra-window {
+    background: #E2D8CB;
+    border: 4px ridge #BFC8CD;
+    padding: 5px;
+    box-shadow: 5px 5px 0 #376484;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+
+/* RETRO WINDOW BAR */
+
+.home-extra-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0A2845;
+    color: #FFFFFF;
+    padding: 10px 12px;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* WINDOW CONTENT */
+
+.home-extra-content {
+    background: #F8F3EA;
+    border: 1px solid #376484;
+    padding: 25px;
+    text-align: center;
+    color: #0A2845;
+}
+
+.home-extra-label {
+    color: #376484;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.home-extra-content h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-style: italic;
+    color: #7F1A1B;
+    margin: 15px 0;
+}
+
+.home-extra-content p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.home-extra-content label {
+    display: block;
+    color: #376484;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+
+/* SEARCH BOX */
+
+.home-search-box {
+    display: flex;
+    gap: 10px;
+    max-width: 650px;
+    margin: 15px auto;
+}
+
+#home-search {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 2px inset #BFC8CD;
+    background: #FFFFFF;
+    color: #0A2845;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+#home-search-clear {
+    padding: 10px 15px;
+    background: #7F1A1B;
+    color: #FFFFFF;
+    border: 3px ridge #BFC8CD;
+    font-family: "Courier New", monospace;
+    cursor: pointer;
+}
+
+#home-search-clear:hover {
+    background: #376484;
+}
+
+
+/* SEARCH RESULTS */
+
+#home-search-status {
+    color: #376484;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    margin: 15px 0;
+}
+
+#home-search-results {
+    display: grid;
+    gap: 8px;
+    max-width: 650px;
+    margin: 15px auto;
+    text-align: left;
+}
+
+.home-search-result {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: #E2D8CB;
+    border: 1px solid #376484;
+    color: #0A2845;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.home-search-result:hover {
+    background: #B1CFE4;
+}
+
+.home-search-result-icon {
+    font-size: 22px;
+}
+
+.home-search-result strong {
+    display: block;
+    color: #7F1A1B;
+    margin-bottom: 5px;
+}
+
+.home-search-result small {
+    display: block;
+    color: #376484;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+
+/* SITEMAP AND WEBMASTER GRID */
+
+.home-extra-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.home-extra-grid .home-extra-window {
+    display: flex;
+    flex-direction: column;
+}
+
+.home-extra-grid .home-extra-content {
+    flex: 1;
+}
+
+
+/* SITEMAP LIST */
+
+.home-sitemap-list {
+    list-style-type: disc;
+    text-align: left;
+    max-width: 220px;
+    padding-left: 30px;
+    margin: 20px auto;
+}
+
+.home-sitemap-list li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #BFC8CD;
+}
+
+.home-sitemap-list li::marker {
+    color: #7F1A1B;
+}
+
+.home-sitemap-list a {
+    color: #0A2845;
+    text-decoration: underline;
+    font-size: 15px;
+}
+
+.home-sitemap-list a:hover {
+    color: #7F1A1B;
+}
+
+
+/* WEBMASTER INFORMATION */
+
+.home-extra-content .home-webmaster-name {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: bold;
+    color: #7F1A1B;
+    margin: 20px 0 10px;
+}
+
+.home-extra-content .home-webmaster-course {
+    color: #376484;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.home-extra-content hr {
+    border: none;
+    border-top: 1px dashed #376484;
+    margin: 20px 0;
+}
+
+.home-extra-content abbr {
+    text-decoration: underline dotted;
+    cursor: help;
+}
+
+.home-extra-content .home-webmaster-signature {
+    color: #7F1A1B;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.home-extra-section a:focus-visible,
+.home-extra-section button:focus-visible,
+.home-extra-section input:focus-visible {
+    outline: 3px solid #7F1A1B;
+    outline-offset: 3px;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .home-extra-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-extra-content {
+        padding: 20px 15px;
+    }
+
+    .home-extra-content h2 {
+        font-size: 23px;
+    }
+
+    .home-search-box {
+        flex-wrap: wrap;
+    }
+
+    #home-search {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    #home-search-clear {
+        width: 100%;
+    }
+
+}
+
+/* =====================================
+   BIODATA - MY DREAM DESTINATIONS
+===================================== */
+
+.biodata-page .bio-travel-window {
+    width: 85%;
+    max-width: 750px;
+    margin: 40px auto;
+    background: #E2D8CB;
+    border: 4px ridge #BFC8CD;
+    padding: 5px;
+    box-shadow: 6px 6px 0 #376484;
+    box-sizing: border-box;
+}
+
+
+/* RETRO WINDOW BAR */
+
+.bio-travel-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0A2845;
+    color: #FFFFFF;
+    padding: 10px 12px;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* TRAVEL CONTENT */
+
+.bio-travel-content {
+    background: #F8F3EA;
+    border: 1px solid #376484;
+    padding: 30px;
+    text-align: center;
+    color: #0A2845;
+    font-family: Georgia, serif;
+}
+
+.bio-travel-label {
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #376484;
+    font-weight: bold;
+}
+
+.bio-travel-content h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-style: italic;
+    color: #7F1A1B;
+    margin: 15px 0;
+}
+
+.bio-travel-subtitle {
+    font-size: 14px;
+    font-style: italic;
+    color: #376484;
+    margin-bottom: 25px;
+}
+
+
+/* TRAVEL POSTCARD IMAGE */
+
+.bio-travel-postcard {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 10px;
+    background: #E2D8CB;
+    border: 2px dashed #376484;
+    box-shadow: 4px 4px 0 #BFC8CD;
+}
+
+.bio-travel-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+}
+
+.bio-travel-instruction {
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: bold;
+    color: #7F1A1B;
+    margin: 20px 0;
+}
+
+
+/* DESTINATION LINKS */
+
+.bio-travel-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.bio-travel-links a {
+    display: block;
+    background: #E2D8CB;
+    padding: 15px;
+    border: 1px dashed #376484;
+    color: #0A2845;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.bio-travel-links a:hover {
+    background: #B1CFE4;
+}
+
+.bio-travel-links strong {
+    display: block;
+    font-family: Georgia, serif;
+    color: #7F1A1B;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.bio-travel-links small {
+    display: block;
+    color: #376484;
+    font-size: 12px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.bio-travel-links a:focus-visible {
+    outline: 3px solid #7F1A1B;
+    outline-offset: 3px;
+}
+
+.bio-travel-ending {
+    color: #7F1A1B;
+    font-size: 15px;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .biodata-page .bio-travel-window {
+        width: 92%;
+    }
+
+    .bio-travel-content {
+        padding: 20px 15px;
+    }
+
+    .bio-travel-content h2 {
+        font-size: 25px;
+    }
+
+    .bio-travel-links {
+        grid-template-columns: 1fr;
+    }
+
+    .bio-travel-postcard {
+        padding: 5px;
+    }
+
+}
+
+/* =====================================
+   SHARED ACCESSIBILITY TOOLBAR
+===================================== */
+
+.accessibility-toolbar {
+    width: 90%;
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 15px;
+    background: #F8F3EA;
+    border: 3px ridge #BFC8CD;
+    box-shadow: 3px 3px 0 #376484;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.accessibility-heading {
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #7F1A1B;
+    margin: 0 0 12px;
+}
+
+.accessibility-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.accessibility-options button {
+    background: #E2D8CB;
+    color: #0A2845;
+    border: 3px ridge #BFC8CD;
+    padding: 8px 12px;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.accessibility-options button:hover {
+    background: #B1CFE4;
+}
+
+.accessibility-options button[aria-pressed="true"] {
+    background: #7F1A1B;
+    color: #FFFFFF;
+    border-style: inset;
+}
+
+.accessibility-help {
+    display: inline-block;
+    margin-top: 12px;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    color: #376484;
+    text-decoration: underline;
+}
+
+
+/* SKIP TO MAIN CONTENT */
+
+.skip-link {
+    position: fixed;
+    top: -100px;
+    left: 15px;
+    z-index: 99999;
+    padding: 12px 20px;
+    background: #7F1A1B;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+
+/* KEYBOARD FOCUS */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+    outline: 3px solid #7F1A1B;
+    outline-offset: 4px;
+}
+
+
+/* =====================================
+   LARGER TEXT MODE
+===================================== */
+
+html.access-large body {
+    font-size: 20px !important;
+}
+
+html.access-large :is(p, li, dd, dt, td, th,
+                     figcaption, button, label,
+                     a, small, span, input, pre) {
+    font-size: max(18px, 1rem) !important;
+    line-height: 1.6 !important;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+html.access-large h2 {
+    font-size: 32px !important;
+}
+
+html.access-large h3 {
+    font-size: 25px !important;
+}
+
+
+/* =====================================
+   HIGH CONTRAST MODE
+===================================== */
+
+html.access-contrast body,
+html.access-contrast body * {
+    background-color: #000000 !important;
+    background-image: none !important;
+    color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+}
+
+html.access-contrast a {
+    color: #FFFF00 !important;
+    text-decoration: underline !important;
+}
+
+html.access-contrast button[aria-pressed="true"] {
+    background: #FFFF00 !important;
+    color: #000000 !important;
+}
+
+html.access-contrast :focus-visible {
+    outline: 3px solid #FFFF00 !important;
+    outline-offset: 4px;
+}
+
+
+/* =====================================
+   TEXT ONLY MODE
+===================================== */
+
+.access-image-description {
+    display: none;
+}
+
+html.access-text img,
+html.access-text video,
+html.access-text canvas {
+    display: none !important;
+}
+
+html.access-text .access-image-description {
+    display: inline-block;
+    position: static !important;
+    max-width: 100%;
+    padding: 8px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+html.access-text body,
+html.access-text body * {
+    background-image: none !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+}
+
+html.access-text .fam-cover-collage,
+html.access-text .fam-cover-frame,
+html.access-text .fam-portrait {
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: auto !important;
+    transform: none !important;
+}
+
+html.access-text .fam-polaroid {
+    transform: none !important;
+}
+
+html.access-text .fam-memory-button {
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+html.access-text .fam-letter-paper {
+    background: #F8F3EA;
+}
+
+
+/* =====================================
+   REDUCED MOTION MODE
+===================================== */
+
+html.access-motion *,
+html.access-motion *::before,
+html.access-motion *::after,
+html.access-text *,
+html.access-text *::before,
+html.access-text *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+}
+
+html.access-motion .fam-marquee-track,
+html.access-text .fam-marquee-track {
+    transform: none !important;
+    white-space: normal !important;
+    width: auto !important;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .accessibility-toolbar {
+        width: 92%;
+        padding: 12px;
+    }
+
+    .accessibility-options button {
+        font-size: 10px;
+        padding: 8px;
+    }
+
+}
+
+/* =====================================
+   PLAYLIST - MUSIC DISCOVERY WINDOW
+===================================== */
+
+.playlist-body .record-discovery-window {
+    width: 85%;
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 5px;
+    background: #E2D8CB;
+    border: 4px ridge #BFC8CD;
+    box-shadow: 6px 6px 0 #376484;
+    box-sizing: border-box;
+}
+
+.playlist-body .record-discovery-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    background: #0A2845;
+    color: #FFFFFF;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.playlist-body .record-discovery-content {
+    padding: 30px;
+    background: #F8F3EA;
+    border: 1px solid #376484;
+    text-align: center;
+    color: #0A2845;
+    font-family: Georgia, serif;
+}
+
+.playlist-body .record-discovery-label {
+    color: #376484;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.playlist-body .record-discovery-content h2 {
+    margin: 15px 0 10px;
+    color: #7F1A1B;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-style: italic;
+}
+
+.playlist-body .record-discovery-subtitle {
+    color: #376484;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   ARTIST DISCOVERY CARDS
+===================================== */
+
+.playlist-body .record-discovery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.playlist-body .record-discovery-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 10px 20px;
+    background: #E2D8CB;
+    border: 2px dashed #376484;
+    box-shadow: 3px 3px 0 #BFC8CD;
+    color: #0A2845;
+    text-decoration: none;
+    transition: transform 0.2s ease,
+                background 0.2s ease;
+}
+
+.playlist-body .record-discovery-card:hover {
+    background: #B1CFE4;
+    transform: translateY(-4px);
+}
+
+.playlist-body .record-discovery-number {
+    align-self: flex-end;
+    color: #376484;
+    font-family: "Courier New", monospace;
+    font-size: 10px;
+}
+
+.playlist-body .record-discovery-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    background: #0A2845;
+    border: 4px ridge #BFC8CD;
+    border-radius: 50%;
+    color: #FFFFFF;
+    font-size: 25px;
+    box-shadow: 2px 2px 0 #376484;
+}
+
+.playlist-body .record-discovery-card strong {
+    color: #7F1A1B;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    overflow-wrap: anywhere;
+}
+
+.playlist-body .record-discovery-card small {
+    color: #376484;
+    font-family: "Courier New", monospace;
+    font-size: 10px;
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   MUSIC PLATFORM LINKS
+===================================== */
+
+.playlist-body .record-platform-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px 0;
+    border-top: 1px dashed #376484;
+    border-bottom: 1px dashed #376484;
+}
+
+.playlist-body .record-platform-links a,
+.playlist-body .record-listen-link {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #7F1A1B;
+    color: #FFFFFF;
+    border: 3px ridge #BFC8CD;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.playlist-body .record-platform-links a:hover,
+.playlist-body .record-listen-link:hover {
+    background: #376484;
+}
+
+.playlist-body .record-listen-link {
+    margin-top: 12px;
+}
+
+.playlist-body .record-listen-link[hidden] {
+    display: none !important;
+}
+
+
+/* =====================================
+   MUSIC CREDIT
+===================================== */
+
+.playlist-body .record-music-credit {
+    max-width: 600px;
+    margin: 20px auto 10px;
+    color: #376484;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.playlist-body .record-discovery-ending {
+    margin-top: 20px;
+    color: #7F1A1B;
+    font-size: 15px;
+    font-style: italic;
+}
+
+
+/* =====================================
+   PLAYLIST - KEYBOARD ACCESSIBILITY
+===================================== */
+
+.playlist-body .record-artist:focus-visible,
+.playlist-body .record-song:focus-visible,
+.playlist-body .record-discovery-card:focus-visible,
+.playlist-body .record-listen-link:focus-visible,
+.playlist-body .record-platform-links a:focus-visible {
+    outline: 3px solid #7F1A1B;
+    outline-offset: 4px;
+}
+
+
+/* =====================================
+   PLAYLIST - TEXT ONLY MODE
+===================================== */
+
+html.access-text .playlist-body .record-layout {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+}
+
+html.access-text .playlist-body .vinyl-display {
+    display: none !important;
+}
+
+html.access-text .playlist-body .record-collection {
+    width: 95% !important;
+    max-width: 850px;
+    margin: 20px auto;
+    height: auto !important;
+}
+
+html.access-text .playlist-body .record-room-heading {
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+html.access-text .playlist-body .record-room-heading
+.access-image-description {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: #7F1A1B;
+}
+
+html.access-text .playlist-body .record-current-song {
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+html.access-text .playlist-body .record-current-info {
+    width: 100%;
+}
+
+html.access-text .playlist-body .record-artist,
+html.access-text .playlist-body .record-song {
+    height: auto !important;
+    min-height: 40px;
+}
+
+html.access-text .playlist-body .record-discovery-icon {
+    display: none;
+}
+
+html.access-text .playlist-body .record-ending {
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+html.access-text .access-image-description[hidden] {
+    display: none !important;
+}
+
+
+/* =====================================
+   PLAYLIST - LARGER TEXT SUPPORT
+===================================== */
+
+html.access-large .playlist-body .record-artist,
+html.access-large .playlist-body .record-song {
+    height: auto !important;
+    min-height: 45px;
+    flex-wrap: wrap;
+}
+
+html.access-large .playlist-body .record-discovery-card {
+    overflow-wrap: anywhere;
+}
+
+
+/* =====================================
+   PLAYLIST - REDUCED MOTION
+===================================== */
+
+html.access-motion .playlist-body .spinning-vinyl,
+html.access-motion .playlist-body .record-mini-vinyl,
+html.access-text .playlist-body .spinning-vinyl,
+html.access-text .playlist-body .record-mini-vinyl {
+    animation: none !important;
+}
+
+html.access-motion .playlist-body .record-discovery-card:hover,
+html.access-text .playlist-body .record-discovery-card:hover {
+    transform: none !important;
+}
+
+
+/* =====================================
+   PLAYLIST - HIGH CONTRAST
+===================================== */
+
+html.access-contrast .playlist-body
+.record-discovery-card:focus-visible,
+html.access-contrast .playlist-body
+.record-song:focus-visible,
+html.access-contrast .playlist-body
+.record-artist:focus-visible {
+    outline: 3px solid #FFFF00 !important;
+}
+
+html.access-contrast .playlist-body .song-active {
+    border: 3px solid #FFFF00 !important;
+}
+
+
+/* =====================================
+   PLAYLIST - MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .playlist-body .record-discovery-window {
+        width: 92%;
+    }
+
+    .playlist-body .record-discovery-content {
+        padding: 20px 12px;
+    }
+
+    .playlist-body .record-discovery-content h2 {
+        font-size: 25px;
+    }
+
+    .playlist-body .record-discovery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .playlist-body .record-discovery-card strong {
+        font-size: 15px;
+    }
+
+    .playlist-body .record-discovery-card small {
+        font-size: 9px;
+    }
+
+    html.access-large .playlist-body .record-discovery-grid,
+    html.access-text .playlist-body .record-discovery-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 350px) {
+
+    .playlist-body .record-discovery-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =====================================
+   DEVICE REDUCED MOTION PREFERENCE
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .playlist-body .spinning-vinyl,
+    .playlist-body .record-mini-vinyl {
+        animation: none !important;
+    }
+
+    .playlist-body .record-discovery-card {
+        transition: none;
+    }
+
+    .playlist-body .record-discovery-card:hover {
+        transform: none;
+    }
+
+}
+
+/* =====================================
+   WEBSITE FOOTER - CREATION AND UPDATE
+===================================== */
+
+.website-dates {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 85%;
+    max-width: 550px;
+    margin: 20px auto;
+    padding: 20px 0;
+    border-top: 1px dashed #BFC8CD;
+    border-bottom: 1px dashed #BFC8CD;
+    box-sizing: border-box;
+}
+
+.website-date-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 140px;
+    gap: 8px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.website-date-icon {
+    font-size: 24px;
+    color: #B1CFE4;
+}
+
+.website-date-label {
+    font-family: "Courier New", monospace;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #B1CFE4;
+}
+
+.website-date-item time {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    color: #FFFFFF;
+    line-height: 1.6;
+}
+
+.website-footer-signature {
+    font-family: Georgia, serif;
+    font-size: 12px;
+    font-style: italic;
+    color: #B1CFE4;
+    margin: 15px 0 5px;
+}
+
+
+/* ACCESSIBILITY SUPPORT */
+
+html.access-large .website-date-item time {
+    font-size: 20px !important;
+}
+
+html.access-contrast .website-date-item time {
+    color: #FFFFFF !important;
+}
+
+html.access-text .website-date-icon {
+    display: none;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .website-dates {
+        width: 90%;
+        gap: 10px;
+    }
+
+    .website-date-item {
+        min-width: 120px;
+        padding: 8px;
+    }
+
+    .website-date-label {
+        font-size: 9px;
+        letter-spacing: 0.5px;
+    }
+
+    .website-date-item time {
+        font-size: 13px;
+    }
+
+}
+
+/* =====================================
+   SHARED ACCESSIBILITY IMPROVEMENTS
+===================================== */
+
+.accessibility-toolbar .accessibility-help {
+    display: inline-block;
+    margin: 12px 8px 0;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.accessibility-reader {
+    color: #7F1A1B;
+}
+
+
+/* HIDE EMPTY IMAGE DESCRIPTIONS */
+
+.access-image-description[hidden] {
+    display: none !important;
+}
+
+
+/* TEXT ONLY - SHARED HEADER */
+
+html.access-text header h1 {
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+html.access-text header h1
+.access-image-description {
+    position: static !important;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+html.access-text header .tagline {
+    height: auto !important;
+}
+
+html.access-text header .tagline
+.access-image-description {
+    position: static !important;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-style: italic;
+}
+
+
+/* TEXT ONLY - MAIN CONTENT */
+
+html.access-text main {
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+html.access-text .access-image-description {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+html.access-text audio {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* LARGE TEXT - ACCESSIBILITY TOOLBAR */
+
+html.access-large .accessibility-toolbar {
+    height: auto !important;
+}
+
+html.access-large .accessibility-options {
+    flex-wrap: wrap;
+}
+
+html.access-large .accessibility-options button {
+    height: auto !important;
+    white-space: normal;
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.accessibility-toolbar button:focus-visible,
+.accessibility-toolbar a:focus-visible {
+    outline: 3px solid #7F1A1B;
+    outline-offset: 4px;
+}
+
+html.access-contrast
+.accessibility-toolbar button:focus-visible,
+html.access-contrast
+.accessibility-toolbar a:focus-visible {
+    outline: 3px solid #FFFF00 !important;
+}
+
+
+/* MOBILE ACCESSIBILITY */
+
+@media (max-width: 700px) {
+
+    .accessibility-toolbar {
+        width: 92%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .accessibility-options {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .accessibility-toolbar .accessibility-help {
+        font-size: 11px;
+        margin: 10px 5px 0;
+    }
+
+    html.access-text header h1
+    .access-image-description {
+        font-size: 25px;
+    }
+
+}
+
+/* =====================================
+   BIODATA - LITTLE REMINDER
+===================================== */
+
+.biodata-page .bio-little-reminder {
+
+    background: #E2D8CB;
+    border: 2px dashed #376484;
+    border-radius: 5px;
+    padding: 18px 15px;
+    margin: 22px auto;
+    text-align: center;
+    box-shadow: 3px 3px 0 #BFC8CD;
+
+}
+
+.biodata-page .bio-reminder-label {
+
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #7F1A1B;
+    margin: 0 0 12px;
+
+}
+
+.biodata-page .bio-reminder-title {
+
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #376484;
+    line-height: 1.6;
+    margin: 10px 0;
+
+}
+
+.biodata-page .bio-reminder-title strong {
+
+    color: #7F1A1B;
+    font-size: 23px;
+
+}
+
+.biodata-page .bio-reminder-title sub {
+
+    font-size: 65%;
+    vertical-align: sub;
+
+}
+
+.biodata-page .bio-reminder-caption {
+
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-style: italic;
+    color: #7F1A1B;
+    line-height: 1.6;
+    margin: 10px 0 0;
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .biodata-page .bio-little-reminder {
+
+        padding: 15px 10px;
+
+    }
+
+    .biodata-page .bio-reminder-title {
+
+        font-size: 17px;
+
+    }
+
+}
+
+
